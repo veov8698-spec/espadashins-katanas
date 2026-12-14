@@ -1,0 +1,197 @@
+{
+ "filesTotal": 2870,
+ "ueanimFiles": 2852,
+ "parseErrors": 0,
+ "fbxFiles": 2,
+ "texturePng": 15,
+ "referenceImages": 3,
+ "modelsFound": 3,
+ "modelNotes": [
+  "ESPADASHIM.fbx: 19 malhas estaticas (986.142 triangulos), SEM esqueleto, SEM skin, SEM animacao -> auto-rig necessario",
+  "Katana.fbx: 2 malhas (katana 880 tris + bainha 192 tris), estaticas, 8 texturas PBR"
+ ],
+ "rigsDistinctTrackSets": 6,
+ "rigFamilies": 2,
+ "rigs": [
+  {
+   "id": 3732188800,
+   "bones": 68,
+   "clips": 85,
+   "family": "UE4 Mannequin",
+   "example": "FreeflowCombat_Anims/HeavyObjectThrow/AM_HeavyObjectThrow.ueanim",
+   "weaponBones": [],
+   "coreCompatible": true,
+   "needsSpineFold": false
+  },
+  {
+   "id": 3777422104,
+   "bones": 70,
+   "clips": 578,
+   "family": "UE4 Mannequin",
+   "example": "Katana_Anims/Sword_Animations/Content/Sword_Animations/Animations/Sequence1/06_Dodge/06_Dodge_Combat_to_Run/Dodge_Combat_to_Run_L_Seq.ueanim",
+   "weaponBones": [
+    "sword_holder",
+    "weapon_r"
+   ],
+   "coreCompatible": true,
+   "needsSpineFold": false
+  },
+  {
+   "id": 426177297,
+   "bones": 163,
+   "clips": 586,
+   "family": "UE5 Manny/Quinn (165 ossos)",
+   "example": "Katana_Anims/Sword_Animations/Content/Sword_Animations/Animations/Sequence2/06_Dodge/06_Dodge_Combat_to_Run/Dodge_Combat_to_Run_L_Seq.ueanim",
+   "weaponBones": [
+    "interaction",
+    "sword_holder",
+    "weapon_l",
+    "weapon_r",
+    "weapon_r1"
+   ],
+   "coreCompatible": true,
+   "needsSpineFold": true
+  },
+  {
+   "id": 1810968608,
+   "bones": 165,
+   "clips": 576,
+   "family": "UE5 Manny/Quinn (165 ossos)",
+   "example": "Katana_Anims/Sword_Animations/Content/Katana_Animations/Demo/Mannequins/Rigs/Poses/Quinn/Quinn_lowerarm_r_anim.ueanim",
+   "weaponBones": [
+    "Katana_sheath_01",
+    "Katana_sheath_02",
+    "Katana_weapon_01",
+    "Katana_weapon_02",
+    "interaction",
+    "weapon_l",
+    "weapon_r"
+   ],
+   "coreCompatible": true,
+   "needsSpineFold": true
+  },
+  {
+   "id": 3418052484,
+   "bones": 72,
+   "clips": 549,
+   "family": "UE4 Mannequin",
+   "example": "Katana_Anims/Sword_Animations/Content/Katana_Animations/Animations/Sequence/10_Drink_Potion/AS_Drink_Potion_Run_Seq.ueanim",
+   "weaponBones": [
+    "Katana_sheath_01",
+    "Katana_sheath_02",
+    "Katana_weapon_01",
+    "Katana_weapon_02"
+   ],
+   "coreCompatible": true,
+   "needsSpineFold": false
+  },
+  {
+   "id": 214452785,
+   "bones": 165,
+   "clips": 478,
+   "family": "UE5 Manny/Quinn (165 ossos)",
+   "example": "Spear_Anims/Spear_Animations/Content/Spear/Animation/Sequence/06_Dodge/06_Dodge_Combat_to_Run/AS_Dodge_Combat_to_Run_F_R_45_Seq.ueanim",
+   "weaponBones": [
+    "Weapon_Actor_R",
+    "Weapon_Bow_L",
+    "Weapon_Holder",
+    "Weapon_R1",
+    "interaction",
+    "weapon_l",
+    "weapon_r"
+   ],
+   "coreCompatible": true,
+   "needsSpineFold": true
+  }
+ ],
+ "clipsTotal": 2852,
+ "clipsWithRootMotionInPlace": 333,
+ "clipsAdditive": 0,
+ "clipsWithFingers": 2852,
+ "clipsWithWeaponBone": 2767,
+ "clipsWithRootMotionData": 1879,
+ "keyframesTotal": 13324637,
+ "totalSeconds": 3306.0,
+ "compatibleCoreRig": 2852,
+ "compatibleUE4": 1212,
+ "needRetargetSpineFold": 1640,
+ "incompatible": [
+  {
+   "pack": "Poses corretivas Manny/Quinn",
+   "clips": 28,
+   "reason": "Sao pose-assets corretivos (3-16 frames) para o rig Manny/Quinn; usados apenas como referencia de pose de repouso/torcao no retarget."
+  }
+ ],
+ "byPack": {
+  "Freeflow (desarmado)": {
+   "clips": 85
+  },
+  "Katana Sword_Animations/Sequence1": {
+   "clips": 578
+  },
+  "Katana Sword_Animations/Sequence2": {
+   "clips": 586
+  },
+  "Poses corretivas Manny/Quinn": {
+   "clips": 28
+  },
+  "Katana_Animations/Sequence": {
+   "clips": 549
+  },
+  "Katana_Animations/Sequence2": {
+   "clips": 548
+  },
+  "Lança (Spear_Anims)": {
+   "clips": 478
+  }
+ },
+ "byCategory": {
+  "COMBATE": 441,
+  "LOCOMOCAO": 1276,
+  "DEFESA": 807,
+  "CINEMATICA": 69,
+  "REACOES": 179,
+  "OUTROS": 80
+ },
+ "bySub": {
+  "COMBATE/ataque_pesado": 42,
+  "COMBATE/ataque": 163,
+  "LOCOMOCAO/caminhada": 154,
+  "LOCOMOCAO/idle": 30,
+  "DEFESA/contra_ataque": 30,
+  "CINEMATICA/execucao": 59,
+  "REACOES/levantar": 18,
+  "REACOES/cair": 74,
+  "REACOES/receber_golpe": 51,
+  "DEFESA/esquiva": 428,
+  "LOCOMOCAO/corrida": 220,
+  "LOCOMOCAO/parada/arranque": 676,
+  "LOCOMOCAO/mudanca_direcao": 60,
+  "COMBATE/combo": 236,
+  "DEFESA/bloqueio_parry": 349,
+  "LOCOMOCAO/salto": 108,
+  "CINEMATICA/sacar_guardar": 10,
+  "REACOES/morte": 36,
+  "LOCOMOCAO/pose": 28,
+  "OUTROS/utilitario": 2,
+  "OUTROS/nao_classificado": 78
+ },
+ "integratedClips": 73,
+ "retargeted": 73,
+ "notIntegratedReasons": {
+  "Freeflow (desarmado)": "Combate desarmado (socos/contra-golpes/finalizacoes) - incompatível com o arquétipo katana; mantido catalogado. Rig UE4 de 68 ossos compativel (retarget direto, pendente de integracao).",
+  "Lança (Spear_Anims)": "Rig UE5 de 165 ossos: retarget requer dobrar spine_04/05 e neck_02 (mapeamento ja especificado). Falta modelo 3D de lança (nao existe no repositorio) -> pendente.",
+  "Katana_Animations/Sequence": "Variante em rig com ossos Katana_weapon/sheath e reescalonada; duplica o conteudo funcional do Sequence1 (ja integrado) - nao duplicado.",
+  "Katana Sword_Animations/Sequence2": "Rig UE5 (163 ossos) com variacao do mesmo conjunto de combos; retarget requer dobra de coluna (spine_04/05). Duplica o conteudo ja integrado do Sequence1 - reservado para variacoes.",
+  "Katana_Animations/Sequence2": "Rig UE5 (163 ossos). Duplica Sequence1 com variacao de estilo; retarget requer dobra de coluna. Reservado para variacoes futuras.",
+  "Katana Sword_Animations/Sequence1": "Clips nao usados: variantes RM duplicadas, aereos/salto, giro, rolamento, stop/start direcionais (48 direcoes). Compativeis, nao integrados por escopo.",
+  "Poses corretivas Manny/Quinn": "Pose-assets de correcao (nao sao clipes de movimento)."
+ },
+ "integratedByCategory": {
+  "LOCOMOCAO": 10,
+  "CINEMATICA": 8,
+  "COMBATE": 26,
+  "DEFESA": 14,
+  "REACOES": 15
+ }
+}

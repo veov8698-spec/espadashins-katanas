@@ -1,0 +1,8935 @@
+{
+ "idle": {
+  "id": "idle",
+  "file": "Idle_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "idle",
+  "pack": "katana",
+  "n": 141,
+  "dt": 0.07131,
+  "dur": 9.983,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 601,
+  "srcFps": 60.1,
+  "srcKeys": 25505,
+  "srcTracks": 70
+ },
+ "idle_combat": {
+  "id": "idle_combat",
+  "file": "Idle_Combat_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "idle_combate",
+  "pack": "katana",
+  "n": 141,
+  "dt": 0.07131,
+  "dur": 9.983,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 601,
+  "srcFps": 60.1,
+  "srcKeys": 21245,
+  "srcTracks": 70
+ },
+ "draw": {
+  "id": "draw",
+  "file": "Idle_To_Idle_Combat_Seq",
+  "cat": "CINEMATICA",
+  "sub": "sacar_katana",
+  "pack": "katana",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 5767,
+  "srcTracks": 70
+ },
+ "sheathe": {
+  "id": "sheathe",
+  "file": "Idle_Combat_To_Idle_Seq",
+  "cat": "CINEMATICA",
+  "sub": "guardar_katana",
+  "pack": "katana",
+  "n": 38,
+  "dt": 0.035591,
+  "dur": 1.317,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 81,
+  "srcFps": 60.75,
+  "srcKeys": 4701,
+  "srcTracks": 70
+ },
+ "walk": {
+  "id": "walk",
+  "file": "Walk_Loop_F_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "caminhada",
+  "pack": "katana",
+  "n": 30,
+  "dt": 0.036216,
+  "dur": 1.05,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 65,
+  "srcFps": 60.94,
+  "srcKeys": 4762,
+  "srcTracks": 70,
+  "speed": 1.45
+ },
+ "walk_combat_f": {
+  "id": "walk_combat_f",
+  "file": "Walk_Combat_Loop_F_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "caminhada_combate",
+  "pack": "katana",
+  "n": 30,
+  "dt": 0.036216,
+  "dur": 1.05,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 65,
+  "srcFps": 60.94,
+  "srcKeys": 3525,
+  "srcTracks": 70,
+  "speed": 1.67
+ },
+ "walk_combat_b": {
+  "id": "walk_combat_b",
+  "file": "Walk_Combat_Loop_B_180_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "movimento_tras",
+  "pack": "katana",
+  "n": 30,
+  "dt": 0.036216,
+  "dur": 1.05,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 65,
+  "srcFps": 60.94,
+  "srcKeys": 3584,
+  "srcTracks": 70,
+  "speed": 1.6
+ },
+ "walk_combat_l": {
+  "id": "walk_combat_l",
+  "file": "Walk_Combat_Loop_F_L_90_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "movimento_lateral",
+  "pack": "katana",
+  "n": 30,
+  "dt": 0.036216,
+  "dur": 1.05,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 65,
+  "srcFps": 60.94,
+  "srcKeys": 3588,
+  "srcTracks": 70,
+  "speed": 1.67
+ },
+ "walk_combat_r": {
+  "id": "walk_combat_r",
+  "file": "Walk_Combat_Loop_F_R_90_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "movimento_lateral",
+  "pack": "katana",
+  "n": 30,
+  "dt": 0.036216,
+  "dur": 1.05,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 65,
+  "srcFps": 60.94,
+  "srcKeys": 3607,
+  "srcTracks": 70,
+  "speed": 1.67
+ },
+ "run": {
+  "id": "run",
+  "file": "Run_Loop_F_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "corrida",
+  "pack": "katana",
+  "n": 19,
+  "dt": 0.036134,
+  "dur": 0.65,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 41,
+  "srcFps": 61.5,
+  "srcKeys": 2609,
+  "srcTracks": 70,
+  "speed": 4.5
+ },
+ "run_combat": {
+  "id": "run_combat",
+  "file": "Run_Combat_Loop_F_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "corrida_combate",
+  "pack": "katana",
+  "n": 19,
+  "dt": 0.036134,
+  "dur": 0.65,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 41,
+  "srcFps": 61.5,
+  "srcKeys": 2508,
+  "srcTracks": 70,
+  "speed": 4.5
+ },
+ "sprint_combat": {
+  "id": "sprint_combat",
+  "file": "Run_Fast_Combat_Loop_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "corrida_rapida",
+  "pack": "katana",
+  "n": 14,
+  "dt": 0.03466,
+  "dur": 0.451,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 29,
+  "srcFps": 62.14,
+  "srcKeys": 1525,
+  "srcTracks": 70,
+  "speed": 7.7
+ },
+ "atk1_1": {
+  "id": "atk1_1",
+  "file": "Combo_Attack_01_01_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 45,
+  "dt": 0.03561,
+  "dur": 1.567,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 96,
+  "srcFps": 60.63,
+  "srcKeys": 3759,
+  "srcTracks": 70,
+  "combo": 1,
+  "step": 1,
+  "rmDist": 1.31,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.31
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.107,
+    "impact": 0.178,
+    "end": 0.356,
+    "recovery": 0.427,
+    "peakSpeed": 28.691,
+    "dir": [
+     -0.821,
+     -0.267,
+     0.504
+    ],
+    "tipAtImpact": [
+     0.64,
+     -0.008,
+     0.963
+    ]
+   }
+  ]
+ },
+ "atk1_2": {
+  "id": "atk1_2",
+  "file": "Combo_Attack_01_02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 50,
+  "dt": 0.035377,
+  "dur": 1.733,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 106,
+  "srcFps": 60.57,
+  "srcKeys": 5805,
+  "srcTracks": 70,
+  "combo": 1,
+  "step": 2,
+  "rmDist": 2.592,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.592
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.495,
+    "end": 0.601,
+    "recovery": 0.637,
+    "peakSpeed": 32.319,
+    "dir": [
+     -0.597,
+     0.255,
+     -0.761
+    ],
+    "tipAtImpact": [
+     -0.252,
+     -0.03,
+     0.89
+    ]
+   }
+  ]
+ },
+ "atk1_3": {
+  "id": "atk1_3",
+  "file": "Combo_Attack_01_03_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 53,
+  "dt": 0.03558,
+  "dur": 1.85,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 113,
+  "srcFps": 60.54,
+  "srcKeys": 6033,
+  "srcTracks": 70,
+  "combo": 1,
+  "step": 3,
+  "rmDist": 2.522,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.522
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.178,
+    "end": 0.32,
+    "recovery": 1.032,
+    "peakSpeed": 29.14,
+    "dir": [
+     0.296,
+     0.269,
+     0.916
+    ],
+    "tipAtImpact": [
+     -1.328,
+     1.206,
+     0.692
+    ]
+   }
+  ]
+ },
+ "atk1_4": {
+  "id": "atk1_4",
+  "file": "Combo_Attack_01_04_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 51,
+  "dt": 0.036003,
+  "dur": 1.8,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 110,
+  "srcFps": 60.55,
+  "srcKeys": 5996,
+  "srcTracks": 70,
+  "combo": 1,
+  "step": 4,
+  "rmDist": 4.773,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.773
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.144,
+    "impact": 0.216,
+    "end": 0.504,
+    "recovery": 0.576,
+    "peakSpeed": 41.757,
+    "dir": [
+     0.119,
+     -0.185,
+     0.976
+    ],
+    "tipAtImpact": [
+     0.571,
+     1.167,
+     0.854
+    ]
+   }
+  ]
+ },
+ "atk2_1": {
+  "id": "atk2_1",
+  "file": "Combo_Attack_02_01_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 49,
+  "dt": 0.03542,
+  "dur": 1.7,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 104,
+  "srcFps": 60.58,
+  "srcKeys": 5295,
+  "srcTracks": 70,
+  "combo": 2,
+  "step": 1,
+  "rmDist": 1.8,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.8
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.035,
+    "end": 0.248,
+    "recovery": 0.46,
+    "peakSpeed": 43.752,
+    "dir": [
+     -0.448,
+     0.888,
+     -0.109
+    ],
+    "tipAtImpact": [
+     -0.934,
+     0.559,
+     0.252
+    ]
+   }
+  ]
+ },
+ "atk2_2": {
+  "id": "atk2_2",
+  "file": "Combo_Attack_02_02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 50,
+  "dt": 0.036058,
+  "dur": 1.767,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 108,
+  "srcFps": 60.56,
+  "srcKeys": 5759,
+  "srcTracks": 70,
+  "combo": 2,
+  "step": 2,
+  "rmDist": 3.186,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.186
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.216,
+    "impact": 0.325,
+    "end": 0.649,
+    "recovery": 0.685,
+    "peakSpeed": 40.402,
+    "dir": [
+     -0.276,
+     -0.94,
+     -0.199
+    ],
+    "tipAtImpact": [
+     1.58,
+     0.816,
+     0.432
+    ]
+   }
+  ]
+ },
+ "atk2_3": {
+  "id": "atk2_3",
+  "file": "Combo_Attack_02_03_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 5023,
+  "srcTracks": 70,
+  "combo": 2,
+  "step": 3,
+  "rmDist": 1.975,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -1.975
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.072,
+    "end": 0.215,
+    "recovery": 0.323,
+    "peakSpeed": 31.121,
+    "dir": [
+     0.176,
+     0.904,
+     0.389
+    ],
+    "tipAtImpact": [
+     -1.304,
+     1.256,
+     -0.033
+    ]
+   }
+  ]
+ },
+ "atk2_4": {
+  "id": "atk2_4",
+  "file": "Combo_Attack_02_04_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 55,
+  "dt": 0.035496,
+  "dur": 1.917,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 117,
+  "srcFps": 60.52,
+  "srcKeys": 6188,
+  "srcTracks": 70,
+  "combo": 2,
+  "step": 4,
+  "rmDist": 5.333,
+  "rmEnd": [
+   0.0,
+   0.0,
+   5.333
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.071,
+    "impact": 0.177,
+    "end": 0.319,
+    "recovery": 0.355,
+    "peakSpeed": 19.687,
+    "dir": [
+     -0.946,
+     0.29,
+     -0.144
+    ],
+    "tipAtImpact": [
+     -0.697,
+     -0.021,
+     0.616
+    ]
+   }
+  ]
+ },
+ "atk3_1": {
+  "id": "atk3_1",
+  "file": "Combo_Attack_03_01_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 45,
+  "dt": 0.03561,
+  "dur": 1.567,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 96,
+  "srcFps": 60.63,
+  "srcKeys": 4647,
+  "srcTracks": 70,
+  "combo": 3,
+  "step": 1,
+  "rmDist": 1.456,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.456
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.285,
+    "recovery": 0.427,
+    "peakSpeed": 34.397,
+    "dir": [
+     -0.116,
+     0.932,
+     0.343
+    ],
+    "tipAtImpact": [
+     -0.612,
+     0.845,
+     0.703
+    ]
+   }
+  ]
+ },
+ "atk3_2": {
+  "id": "atk3_2",
+  "file": "Combo_Attack_03_02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 40,
+  "dt": 0.035902,
+  "dur": 1.4,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 86,
+  "srcFps": 60.71,
+  "srcKeys": 4461,
+  "srcTracks": 70,
+  "combo": 3,
+  "step": 2,
+  "rmDist": 1.77,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.77
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.251,
+    "recovery": 0.287,
+    "peakSpeed": 23.233,
+    "dir": [
+     0.495,
+     -0.697,
+     0.519
+    ],
+    "tipAtImpact": [
+     -0.266,
+     0.45,
+     -0.574
+    ]
+   }
+  ]
+ },
+ "atk3_3": {
+  "id": "atk3_3",
+  "file": "Combo_Attack_03_03_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 55,
+  "dt": 0.035496,
+  "dur": 1.917,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 117,
+  "srcFps": 60.52,
+  "srcKeys": 5803,
+  "srcTracks": 70,
+  "combo": 3,
+  "step": 3,
+  "rmDist": 2.133,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.133
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.035,
+    "start": 0.035,
+    "impact": 0.106,
+    "end": 0.319,
+    "recovery": 0.923,
+    "peakSpeed": 26.499,
+    "dir": [
+     -0.571,
+     0.597,
+     0.564
+    ],
+    "tipAtImpact": [
+     -1.275,
+     0.555,
+     -0.336
+    ]
+   },
+   {
+    "windup": 0.035,
+    "start": 0.639,
+    "impact": 0.745,
+    "end": 0.816,
+    "recovery": 0.923,
+    "peakSpeed": 21.512,
+    "dir": [
+     -0.515,
+     0.678,
+     0.525
+    ],
+    "tipAtImpact": [
+     -0.272,
+     0.067,
+     0.552
+    ]
+   }
+  ]
+ },
+ "atk3_4": {
+  "id": "atk3_4",
+  "file": "Combo_Attack_03_04_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 58,
+  "dt": 0.035967,
+  "dur": 2.05,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 125,
+  "srcFps": 60.48,
+  "srcKeys": 6303,
+  "srcTracks": 70,
+  "combo": 3,
+  "step": 4,
+  "rmDist": 3.35,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.35
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.252,
+    "start": 0.288,
+    "impact": 0.719,
+    "end": 0.791,
+    "recovery": 0.827,
+    "peakSpeed": 33.062,
+    "dir": [
+     0.366,
+     -0.925,
+     0.1
+    ],
+    "tipAtImpact": [
+     0.609,
+     2.123,
+     0.851
+    ]
+   }
+  ]
+ },
+ "atk4_1": {
+  "id": "atk4_1",
+  "file": "Combo_Attack_04_01_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 4982,
+  "srcTracks": 70,
+  "combo": 4,
+  "step": 1,
+  "rmDist": 1.772,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.772
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.251,
+    "recovery": 0.287,
+    "peakSpeed": 35.224,
+    "dir": [
+     -0.325,
+     0.904,
+     -0.277
+    ],
+    "tipAtImpact": [
+     -0.266,
+     0.126,
+     -0.039
+    ]
+   }
+  ]
+ },
+ "atk4_2": {
+  "id": "atk4_2",
+  "file": "Combo_Attack_04_02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 51,
+  "dt": 0.03567,
+  "dur": 1.783,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 109,
+  "srcFps": 60.56,
+  "srcKeys": 5726,
+  "srcTracks": 70,
+  "combo": 4,
+  "step": 2,
+  "rmDist": 1.06,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.06
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.25,
+    "end": 0.392,
+    "recovery": 0.428,
+    "peakSpeed": 41.283,
+    "dir": [
+     0.709,
+     0.577,
+     0.405
+    ],
+    "tipAtImpact": [
+     -1.516,
+     0.77,
+     0.39
+    ]
+   }
+  ]
+ },
+ "atk4_3": {
+  "id": "atk4_3",
+  "file": "Combo_Attack_04_03_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 52,
+  "dt": 0.035951,
+  "dur": 1.833,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 112,
+  "srcFps": 60.54,
+  "srcKeys": 5407,
+  "srcTracks": 70,
+  "combo": 4,
+  "step": 3,
+  "rmDist": 2.99,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.99
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.108,
+    "end": 0.431,
+    "recovery": 0.503,
+    "peakSpeed": 32.339,
+    "dir": [
+     -0.666,
+     -0.746,
+     -0.012
+    ],
+    "tipAtImpact": [
+     0.003,
+     -0.43,
+     0.423
+    ]
+   }
+  ]
+ },
+ "atk4_4": {
+  "id": "atk4_4",
+  "file": "Combo_Attack_04_04_Seq",
+  "cat": "COMBATE",
+  "sub": "combo",
+  "pack": "katana",
+  "n": 53,
+  "dt": 0.03558,
+  "dur": 1.85,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 113,
+  "srcFps": 60.54,
+  "srcKeys": 5456,
+  "srcTracks": 70,
+  "combo": 4,
+  "step": 4,
+  "rmDist": 5.002,
+  "rmEnd": [
+   0.0,
+   0.0,
+   5.002
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.071,
+    "impact": 0.107,
+    "end": 0.142,
+    "recovery": 0.285,
+    "peakSpeed": 10.597,
+    "dir": [
+     0.899,
+     -0.005,
+     -0.437
+    ],
+    "tipAtImpact": [
+     -0.564,
+     0.057,
+     -0.54
+    ]
+   },
+   {
+    "windup": 0.356,
+    "start": 0.391,
+    "impact": 0.463,
+    "end": 0.569,
+    "recovery": 0.605,
+    "peakSpeed": 21.769,
+    "dir": [
+     -0.865,
+     -0.29,
+     -0.41
+    ],
+    "tipAtImpact": [
+     0.076,
+     0.186,
+     0.397
+    ]
+   }
+  ]
+ },
+ "wave_1": {
+  "id": "wave_1",
+  "file": "Combo_Attack_Wave_05_01_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_onda",
+  "pack": "katana",
+  "n": 45,
+  "dt": 0.03561,
+  "dur": 1.567,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 96,
+  "srcFps": 60.63,
+  "srcKeys": 4606,
+  "srcTracks": 70,
+  "combo": 5,
+  "step": 1,
+  "rmDist": 0.354,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.354
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.249,
+    "recovery": 0.285,
+    "peakSpeed": 29.375,
+    "dir": [
+     -0.853,
+     0.494,
+     -0.165
+    ],
+    "tipAtImpact": [
+     -0.011,
+     0.09,
+     0.096
+    ]
+   }
+  ]
+ },
+ "wave_2": {
+  "id": "wave_2",
+  "file": "Combo_Attack_Wave_05_02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_onda",
+  "pack": "katana",
+  "n": 43,
+  "dt": 0.036115,
+  "dur": 1.517,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 93,
+  "srcFps": 60.65,
+  "srcKeys": 4821,
+  "srcTracks": 70,
+  "combo": 5,
+  "step": 2,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.181,
+    "end": 0.253,
+    "recovery": 0.289,
+    "peakSpeed": 25.38,
+    "dir": [
+     -0.404,
+     0.45,
+     -0.796
+    ],
+    "tipAtImpact": [
+     -0.392,
+     -0.153,
+     0.481
+    ]
+   }
+  ]
+ },
+ "wave_3": {
+  "id": "wave_3",
+  "file": "Combo_Attack_Wave_05_03_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_onda",
+  "pack": "katana",
+  "n": 44,
+  "dt": 0.036051,
+  "dur": 1.55,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 95,
+  "srcFps": 60.64,
+  "srcKeys": 5047,
+  "srcTracks": 70,
+  "combo": 5,
+  "step": 3,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.144,
+    "end": 0.252,
+    "recovery": 0.288,
+    "peakSpeed": 24.073,
+    "dir": [
+     0.541,
+     0.645,
+     0.539
+    ],
+    "tipAtImpact": [
+     -1.397,
+     1.617,
+     -0.2
+    ]
+   }
+  ]
+ },
+ "wave_4": {
+  "id": "wave_4",
+  "file": "Combo_Attack_Wave_05_04_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_onda",
+  "pack": "katana",
+  "n": 48,
+  "dt": 0.035464,
+  "dur": 1.667,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 102,
+  "srcFps": 60.59,
+  "srcKeys": 5283,
+  "srcTracks": 70,
+  "combo": 5,
+  "step": 4,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.213,
+    "end": 0.319,
+    "recovery": 0.355,
+    "peakSpeed": 31.398,
+    "dir": [
+     -0.555,
+     0.332,
+     -0.763
+    ],
+    "tipAtImpact": [
+     -0.575,
+     0.077,
+     0.612
+    ]
+   }
+  ]
+ },
+ "air_1": {
+  "id": "air_1",
+  "file": "Combo_Attack_Air_06_01_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_aereo",
+  "pack": "katana",
+  "n": 26,
+  "dt": 0.036012,
+  "dur": 0.9,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 56,
+  "srcFps": 61.09,
+  "srcKeys": 2840,
+  "srcTracks": 70,
+  "combo": 6,
+  "step": 1,
+  "rmDist": 1.883,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.883
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.072,
+    "start": 0.072,
+    "impact": 0.18,
+    "end": 0.288,
+    "recovery": 0.324,
+    "peakSpeed": 30.329,
+    "dir": [
+     0.513,
+     0.359,
+     0.78
+    ],
+    "tipAtImpact": [
+     -0.785,
+     2.423,
+     0.608
+    ]
+   },
+   {
+    "windup": 0.54,
+    "start": 0.648,
+    "impact": 0.72,
+    "end": 0.828,
+    "recovery": 0.864,
+    "peakSpeed": 18.619,
+    "dir": [
+     -0.883,
+     -0.432,
+     -0.181
+    ],
+    "tipAtImpact": [
+     0.261,
+     0.349,
+     0.817
+    ]
+   }
+  ]
+ },
+ "air_2": {
+  "id": "air_2",
+  "file": "Combo_Attack_Air_06_02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_aereo",
+  "pack": "katana",
+  "n": 23,
+  "dt": 0.036379,
+  "dur": 0.8,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 50,
+  "srcFps": 61.22,
+  "srcKeys": 2886,
+  "srcTracks": 70,
+  "combo": 6,
+  "step": 2,
+  "rmDist": 1.483,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.483
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.255,
+    "recovery": 0.255,
+    "peakSpeed": 27.92,
+    "dir": [
+     -0.486,
+     -0.781,
+     0.393
+    ],
+    "tipAtImpact": [
+     -0.192,
+     1.389,
+     -0.331
+    ]
+   }
+  ]
+ },
+ "air_3": {
+  "id": "air_3",
+  "file": "Combo_Attack_Air_06_03_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_aereo",
+  "pack": "katana",
+  "n": 28,
+  "dt": 0.035196,
+  "dur": 0.95,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 59,
+  "srcFps": 61.03,
+  "srcKeys": 3084,
+  "srcTracks": 70,
+  "combo": 6,
+  "step": 3,
+  "rmDist": 1.236,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.236
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.035,
+    "end": 0.282,
+    "recovery": 0.317,
+    "peakSpeed": 25.004,
+    "dir": [
+     -0.686,
+     0.666,
+     0.292
+    ],
+    "tipAtImpact": [
+     -0.389,
+     1.029,
+     -1.069
+    ]
+   },
+   {
+    "windup": 0.458,
+    "start": 0.493,
+    "impact": 0.704,
+    "end": 0.809,
+    "recovery": 0.88,
+    "peakSpeed": 22.319,
+    "dir": [
+     -0.973,
+     -0.025,
+     -0.228
+    ],
+    "tipAtImpact": [
+     -0.132,
+     0.211,
+     0.538
+    ]
+   }
+  ]
+ },
+ "air_4": {
+  "id": "air_4",
+  "file": "Combo_Attack_Air_06_04_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_aereo",
+  "pack": "katana",
+  "n": 30,
+  "dt": 0.036216,
+  "dur": 1.05,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 65,
+  "srcFps": 60.94,
+  "srcKeys": 3463,
+  "srcTracks": 70,
+  "combo": 6,
+  "step": 4,
+  "rmDist": 1.35,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.35
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.072,
+    "end": 0.362,
+    "recovery": 0.398,
+    "peakSpeed": 24.517,
+    "dir": [
+     0.653,
+     -0.753,
+     -0.078
+    ],
+    "tipAtImpact": [
+     -0.515,
+     1.332,
+     -0.475
+    ]
+   }
+  ]
+ },
+ "airw_1": {
+  "id": "airw_1",
+  "file": "Combo_Attack_Air_Wave_07_01_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_giro",
+  "pack": "katana",
+  "n": 26,
+  "dt": 0.036012,
+  "dur": 0.9,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 56,
+  "srcFps": 61.09,
+  "srcKeys": 3002,
+  "srcTracks": 70,
+  "combo": 7,
+  "step": 1,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.18,
+    "recovery": 0.216,
+    "peakSpeed": 36.033,
+    "dir": [
+     -0.015,
+     0.659,
+     0.752
+    ],
+    "tipAtImpact": [
+     -1.41,
+     1.085,
+     -0.245
+    ]
+   }
+  ]
+ },
+ "airw_2": {
+  "id": "airw_2",
+  "file": "Combo_Attack_Air_Wave_07_02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_giro",
+  "pack": "katana",
+  "n": 29,
+  "dt": 0.035724,
+  "dur": 1.0,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 62,
+  "srcFps": 60.98,
+  "srcKeys": 3151,
+  "srcTracks": 70,
+  "combo": 7,
+  "step": 2,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.071,
+    "end": 0.214,
+    "recovery": 0.25,
+    "peakSpeed": 31.128,
+    "dir": [
+     -0.613,
+     -0.717,
+     0.333
+    ],
+    "tipAtImpact": [
+     0.473,
+     0.288,
+     -0.334
+    ]
+   }
+  ]
+ },
+ "airw_3": {
+  "id": "airw_3",
+  "file": "Combo_Attack_Air_Wave_07_03_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_giro",
+  "pack": "katana",
+  "n": 26,
+  "dt": 0.035345,
+  "dur": 0.884,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 55,
+  "srcFps": 61.11,
+  "srcKeys": 3026,
+  "srcTracks": 70,
+  "combo": 7,
+  "step": 3,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.071,
+    "end": 0.212,
+    "recovery": 0.247,
+    "peakSpeed": 23.098,
+    "dir": [
+     -0.503,
+     0.548,
+     0.668
+    ],
+    "tipAtImpact": [
+     -1.321,
+     1.532,
+     -0.367
+    ]
+   },
+   {
+    "windup": 0.459,
+    "start": 0.566,
+    "impact": 0.707,
+    "end": 0.813,
+    "recovery": 0.848,
+    "peakSpeed": 27.902,
+    "dir": [
+     -0.897,
+     -0.441,
+     -0.015
+    ],
+    "tipAtImpact": [
+     0.197,
+     0.695,
+     0.98
+    ]
+   }
+  ]
+ },
+ "airw_4": {
+  "id": "airw_4",
+  "file": "Combo_Attack_Air_Wave_07_04_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_giro",
+  "pack": "katana",
+  "n": 26,
+  "dt": 0.036012,
+  "dur": 0.9,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 56,
+  "srcFps": 61.09,
+  "srcKeys": 3072,
+  "srcTracks": 70,
+  "combo": 7,
+  "step": 4,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.072,
+    "end": 0.252,
+    "recovery": 0.324,
+    "peakSpeed": 30.328,
+    "dir": [
+     0.371,
+     -0.9,
+     0.229
+    ],
+    "tipAtImpact": [
+     0.35,
+     1.33,
+     -0.866
+    ]
+   }
+  ]
+ },
+ "dash_atk": {
+  "id": "dash_atk",
+  "file": "Dash_Air_Attack_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_investida",
+  "pack": "katana",
+  "n": 19,
+  "dt": 0.036134,
+  "dur": 0.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 41,
+  "srcFps": 61.5,
+  "srcKeys": 2542,
+  "srcTracks": 70,
+  "rmDist": 6.575,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.575
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.072,
+    "end": 0.181,
+    "recovery": 0.47,
+    "peakSpeed": 16.573,
+    "dir": [
+     -0.217,
+     -0.467,
+     0.857
+    ],
+    "tipAtImpact": [
+     -0.724,
+     0.376,
+     -0.573
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.325,
+    "impact": 0.361,
+    "end": 0.47,
+    "recovery": 0.47,
+    "peakSpeed": 29.691,
+    "dir": [
+     -0.402,
+     0.327,
+     -0.855
+    ],
+    "tipAtImpact": [
+     0.206,
+     -0.195,
+     0.734
+    ]
+   }
+  ]
+ },
+ "slam_1": {
+  "id": "slam_1",
+  "file": "Attack_Air_To_Floor_End_01_Seq",
+  "cat": "COMBATE",
+  "sub": "corte_brutal",
+  "pack": "katana",
+  "n": 42,
+  "dt": 0.035777,
+  "dur": 1.467,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 90,
+  "srcFps": 60.67,
+  "srcKeys": 4979,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.215,
+    "recovery": 0.286,
+    "peakSpeed": 14.622,
+    "dir": [
+     -0.27,
+     -0.795,
+     0.543
+    ],
+    "tipAtImpact": [
+     1.045,
+     0.92,
+     0.009
+    ]
+   }
+  ]
+ },
+ "slam_2": {
+  "id": "slam_2",
+  "file": "Attack_Air_To_Floor_End_02_Seq",
+  "cat": "COMBATE",
+  "sub": "corte_brutal",
+  "pack": "katana",
+  "n": 42,
+  "dt": 0.03537,
+  "dur": 1.45,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 89,
+  "srcFps": 60.68,
+  "srcKeys": 4584,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.106,
+    "end": 0.212,
+    "recovery": 0.212,
+    "peakSpeed": 23.783,
+    "dir": [
+     0.06,
+     -0.816,
+     0.575
+    ],
+    "tipAtImpact": [
+     0.625,
+     1.723,
+     0.572
+    ]
+   }
+  ]
+ },
+ "slam_3": {
+  "id": "slam_3",
+  "file": "Attack_Air_To_Floor_End_03_Seq",
+  "cat": "COMBATE",
+  "sub": "corte_brutal",
+  "pack": "katana",
+  "n": 38,
+  "dt": 0.036042,
+  "dur": 1.334,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 82,
+  "srcFps": 60.74,
+  "srcKeys": 4751,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.108,
+    "recovery": 0.18,
+    "peakSpeed": 14.716,
+    "dir": [
+     0.147,
+     -0.18,
+     0.973
+    ],
+    "tipAtImpact": [
+     0.858,
+     0.906,
+     -0.943
+    ]
+   }
+  ]
+ },
+ "launch_up": {
+  "id": "launch_up",
+  "file": "Attack_Up_Floor_To_Air_02_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_ascendente",
+  "pack": "katana",
+  "n": 28,
+  "dt": 0.035813,
+  "dur": 0.967,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 60,
+  "srcFps": 61.02,
+  "srcKeys": 3276,
+  "srcTracks": 70,
+  "rmDist": 1.462,
+  "rmEnd": [
+   0.0,
+   3.652,
+   1.462
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.394,
+    "end": 0.501,
+    "recovery": 0.931,
+    "peakSpeed": 22.828,
+    "dir": [
+     -0.05,
+     0.668,
+     -0.742
+    ],
+    "tipAtImpact": [
+     -1.171,
+     1.403,
+     0.451
+    ]
+   }
+  ]
+ },
+ "air_up": {
+  "id": "air_up",
+  "file": "Attack_Up_Air_To_Air_03_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_ascendente",
+  "pack": "katana",
+  "n": 28,
+  "dt": 0.035813,
+  "dur": 0.967,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 60,
+  "srcFps": 61.02,
+  "srcKeys": 3215,
+  "srcTracks": 70,
+  "rmDist": 1.462,
+  "rmEnd": [
+   0.0,
+   3.652,
+   1.462
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.251,
+    "impact": 0.394,
+    "end": 0.537,
+    "recovery": 0.931,
+    "peakSpeed": 21.672,
+    "dir": [
+     -0.05,
+     0.606,
+     -0.794
+    ],
+    "tipAtImpact": [
+     -1.169,
+     1.589,
+     0.44
+    ]
+   }
+  ]
+ },
+ "kv2a_1": {
+  "id": "kv2a_1",
+  "file": "AS_Combo_Attack_01_01_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v2",
+  "pack": "katv2",
+  "n": 26,
+  "dt": 0.036012,
+  "dur": 0.9,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 56,
+  "srcFps": 61.09,
+  "srcKeys": 2950,
+  "srcTracks": 72,
+  "combo": 9,
+  "step": 1,
+  "rmDist": 0.909,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.909
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.144,
+    "end": 0.252,
+    "recovery": 0.288,
+    "peakSpeed": 28.889,
+    "dir": [
+     -0.001,
+     0.061,
+     0.998
+    ],
+    "tipAtImpact": [
+     0.323,
+     0.251,
+     -0.658
+    ]
+   }
+  ]
+ },
+ "kv2b_1": {
+  "id": "kv2b_1",
+  "file": "AS_Combo_Attack_02_01_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v2",
+  "pack": "katv2",
+  "n": 36,
+  "dt": 0.035244,
+  "dur": 1.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 76,
+  "srcFps": 60.8,
+  "srcKeys": 3412,
+  "srcTracks": 72,
+  "combo": 10,
+  "step": 1,
+  "rmDist": 0.909,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.909
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.176,
+    "end": 0.282,
+    "recovery": 0.282,
+    "peakSpeed": 24.455,
+    "dir": [
+     -0.19,
+     -0.922,
+     0.337
+    ],
+    "tipAtImpact": [
+     -0.038,
+     -0.119,
+     0.695
+    ]
+   }
+  ]
+ },
+ "kv2c_1": {
+  "id": "kv2c_1",
+  "file": "AS_Combo_Attack_05_01_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v5",
+  "pack": "katv2",
+  "n": 80,
+  "dt": 0.035655,
+  "dur": 2.817,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 171,
+  "srcFps": 60.35,
+  "srcKeys": 9098,
+  "srcTracks": 72,
+  "combo": 16,
+  "step": 1,
+  "rmDist": 0.909,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.909
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.178,
+    "end": 0.25,
+    "recovery": 0.285,
+    "peakSpeed": 37.535,
+    "dir": [
+     -0.956,
+     0.192,
+     0.22
+    ],
+    "tipAtImpact": [
+     0.356,
+     -0.063,
+     0.815
+    ]
+   },
+   {
+    "windup": 1.284,
+    "start": 1.319,
+    "impact": 1.391,
+    "end": 1.462,
+    "recovery": 1.64,
+    "peakSpeed": 21.603,
+    "dir": [
+     0.028,
+     0.888,
+     -0.459
+    ],
+    "tipAtImpact": [
+     0.358,
+     0.808,
+     -0.663
+    ]
+   }
+  ]
+ },
+ "kv2d_1": {
+  "id": "kv2d_1",
+  "file": "AS_Combo_Attack_05_01_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v5",
+  "pack": "katv2",
+  "n": 40,
+  "dt": 0.035902,
+  "dur": 1.4,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 86,
+  "srcFps": 60.71,
+  "srcKeys": 4316,
+  "srcTracks": 72,
+  "combo": 17,
+  "step": 1,
+  "rmDist": 0.909,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.909
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.18,
+    "end": 0.251,
+    "recovery": 0.287,
+    "peakSpeed": 33.932,
+    "dir": [
+     -0.852,
+     0.452,
+     0.264
+    ],
+    "tipAtImpact": [
+     0.592,
+     -0.147,
+     0.285
+    ]
+   }
+  ]
+ },
+ "kv2a_2": {
+  "id": "kv2a_2",
+  "file": "AS_Combo_Attack_01_02_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v2",
+  "pack": "katv2",
+  "n": 31,
+  "dt": 0.035564,
+  "dur": 1.067,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 66,
+  "srcFps": 60.92,
+  "srcKeys": 3091,
+  "srcTracks": 72,
+  "combo": 9,
+  "step": 2,
+  "rmDist": 0.972,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.972
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.107,
+    "end": 0.391,
+    "recovery": 0.427,
+    "peakSpeed": 38.394,
+    "dir": [
+     0.263,
+     0.053,
+     -0.963
+    ],
+    "tipAtImpact": [
+     0.237,
+     2.116,
+     1.235
+    ]
+   }
+  ]
+ },
+ "kv2b_2": {
+  "id": "kv2b_2",
+  "file": "AS_Combo_Attack_02_02_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v2",
+  "pack": "katv2",
+  "n": 36,
+  "dt": 0.035244,
+  "dur": 1.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 76,
+  "srcFps": 60.8,
+  "srcKeys": 3487,
+  "srcTracks": 72,
+  "combo": 10,
+  "step": 2,
+  "rmDist": 1.845,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.845
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.035,
+    "start": 0.035,
+    "impact": 0.247,
+    "end": 0.317,
+    "recovery": 0.317,
+    "peakSpeed": 36.564,
+    "dir": [
+     0.262,
+     -0.246,
+     -0.933
+    ],
+    "tipAtImpact": [
+     -0.899,
+     0.226,
+     0.852
+    ]
+   }
+  ]
+ },
+ "kv2c_2": {
+  "id": "kv2c_2",
+  "file": "AS_Combo_Attack_05_02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v5",
+  "pack": "katv2",
+  "n": 79,
+  "dt": 0.035685,
+  "dur": 2.783,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 169,
+  "srcFps": 60.36,
+  "srcKeys": 8616,
+  "srcTracks": 72,
+  "combo": 16,
+  "step": 2,
+  "rmDist": 0.756,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.756
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.107,
+    "end": 0.178,
+    "recovery": 0.214,
+    "peakSpeed": 33.604,
+    "dir": [
+     0.923,
+     0.358,
+     0.141
+    ],
+    "tipAtImpact": [
+     -0.412,
+     2.632,
+     0.247
+    ]
+   },
+   {
+    "windup": 1.249,
+    "start": 1.285,
+    "impact": 1.356,
+    "end": 1.463,
+    "recovery": 1.606,
+    "peakSpeed": 21.507,
+    "dir": [
+     0.028,
+     0.877,
+     -0.48
+    ],
+    "tipAtImpact": [
+     0.351,
+     0.78,
+     -0.643
+    ]
+   }
+  ]
+ },
+ "kv2d_2": {
+  "id": "kv2d_2",
+  "file": "AS_Combo_Attack_05_02_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v5",
+  "pack": "katv2",
+  "n": 39,
+  "dt": 0.03597,
+  "dur": 1.367,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 84,
+  "srcFps": 60.72,
+  "srcKeys": 4292,
+  "srcTracks": 72,
+  "combo": 17,
+  "step": 2,
+  "rmDist": 0.756,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.756
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.108,
+    "end": 0.18,
+    "recovery": 0.216,
+    "peakSpeed": 33.796,
+    "dir": [
+     0.929,
+     0.343,
+     0.141
+    ],
+    "tipAtImpact": [
+     -0.403,
+     2.627,
+     0.298
+    ]
+   }
+  ]
+ },
+ "kv2a_3": {
+  "id": "kv2a_3",
+  "file": "AS_Combo_Attack_01_03_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v2",
+  "pack": "katv2",
+  "n": 40,
+  "dt": 0.035902,
+  "dur": 1.4,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 86,
+  "srcFps": 60.71,
+  "srcKeys": 4739,
+  "srcTracks": 72,
+  "combo": 9,
+  "step": 3,
+  "rmDist": 7.303,
+  "rmEnd": [
+   0.0,
+   0.0,
+   7.303
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.215,
+    "end": 0.503,
+    "recovery": 0.539,
+    "peakSpeed": 44.791,
+    "dir": [
+     -0.799,
+     -0.331,
+     -0.501
+    ],
+    "tipAtImpact": [
+     0.397,
+     -0.375,
+     0.384
+    ]
+   }
+  ]
+ },
+ "kv2b_3": {
+  "id": "kv2b_3",
+  "file": "AS_Combo_Attack_02_03_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v2",
+  "pack": "katv2",
+  "n": 57,
+  "dt": 0.035419,
+  "dur": 1.983,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 121,
+  "srcFps": 60.5,
+  "srcKeys": 6144,
+  "srcTracks": 72,
+  "combo": 10,
+  "step": 3,
+  "rmDist": 6.328,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.328
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.035,
+    "start": 0.071,
+    "impact": 0.177,
+    "end": 0.708,
+    "recovery": 0.744,
+    "peakSpeed": 56.348,
+    "dir": [
+     0.9,
+     0.098,
+     -0.424
+    ],
+    "tipAtImpact": [
+     0.52,
+     1.768,
+     1.139
+    ]
+   }
+  ]
+ },
+ "kv2c_3": {
+  "id": "kv2c_3",
+  "file": "AS_Combo_Attack_05_03_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v5",
+  "pack": "katv2",
+  "n": 68,
+  "dt": 0.035823,
+  "dur": 2.4,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 146,
+  "srcFps": 60.41,
+  "srcKeys": 7185,
+  "srcTracks": 72,
+  "combo": 16,
+  "step": 3,
+  "rmDist": 1.295,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.295
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.107,
+    "start": 0.143,
+    "impact": 0.179,
+    "end": 0.287,
+    "recovery": 0.322,
+    "peakSpeed": 49.496,
+    "dir": [
+     -0.785,
+     0.192,
+     0.589
+    ],
+    "tipAtImpact": [
+     -0.083,
+     1.882,
+     -1.145
+    ]
+   }
+  ]
+ },
+ "kv2d_3": {
+  "id": "kv2d_3",
+  "file": "AS_Combo_Attack_05_03_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v5",
+  "pack": "katv2",
+  "n": 50,
+  "dt": 0.035377,
+  "dur": 1.733,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 106,
+  "srcFps": 60.57,
+  "srcKeys": 5247,
+  "srcTracks": 72,
+  "combo": 17,
+  "step": 3,
+  "rmDist": 1.295,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.295
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.106,
+    "start": 0.142,
+    "impact": 0.212,
+    "end": 0.283,
+    "recovery": 0.318,
+    "peakSpeed": 49.63,
+    "dir": [
+     -0.878,
+     0.315,
+     -0.361
+    ],
+    "tipAtImpact": [
+     -1.541,
+     1.665,
+     -0.081
+    ]
+   }
+  ]
+ },
+ "kv2a_4": {
+  "id": "kv2a_4",
+  "file": "AS_Combo_Attack_01_04_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v2",
+  "pack": "katv2",
+  "n": 57,
+  "dt": 0.035419,
+  "dur": 1.983,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 121,
+  "srcFps": 60.5,
+  "srcKeys": 5548,
+  "srcTracks": 72,
+  "combo": 9,
+  "step": 4,
+  "rmDist": 8.105,
+  "rmEnd": [
+   0.0,
+   0.0,
+   8.105
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.106,
+    "impact": 0.744,
+    "end": 0.85,
+    "recovery": 1.133,
+    "peakSpeed": 33.939,
+    "dir": [
+     -0.437,
+     -0.62,
+     -0.652
+    ],
+    "tipAtImpact": [
+     0.237,
+     0.823,
+     0.678
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.992,
+    "impact": 1.027,
+    "end": 1.098,
+    "recovery": 1.133,
+    "peakSpeed": 25.281,
+    "dir": [
+     -0.474,
+     -0.727,
+     -0.497
+    ],
+    "tipAtImpact": [
+     0.717,
+     0.526,
+     0.077
+    ]
+   }
+  ]
+ },
+ "kv2b_4": {
+  "id": "kv2b_4",
+  "file": "AS_Combo_Attack_02_04_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v2",
+  "pack": "katv2",
+  "n": 38,
+  "dt": 0.035591,
+  "dur": 1.317,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 81,
+  "srcFps": 60.75,
+  "srcKeys": 4556,
+  "srcTracks": 72,
+  "combo": 10,
+  "step": 4,
+  "rmDist": 5.783,
+  "rmEnd": [
+   0.0,
+   0.0,
+   5.783
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.071,
+    "impact": 0.107,
+    "end": 0.178,
+    "recovery": 0.214,
+    "peakSpeed": 30.96,
+    "dir": [
+     -0.704,
+     0.467,
+     0.535
+    ],
+    "tipAtImpact": [
+     -0.058,
+     -0.038,
+     -0.787
+    ]
+   }
+  ]
+ },
+ "kv2c_4": {
+  "id": "kv2c_4",
+  "file": "AS_Combo_Attack_05_04_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v5",
+  "pack": "katv2",
+  "n": 92,
+  "dt": 0.035715,
+  "dur": 3.25,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 197,
+  "srcFps": 60.31,
+  "srcKeys": 9603,
+  "srcTracks": 72,
+  "combo": 16,
+  "step": 4,
+  "rmDist": 2.006,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.006
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.25,
+    "end": 0.357,
+    "recovery": 0.393,
+    "peakSpeed": 32.16,
+    "dir": [
+     0.003,
+     -0.175,
+     -0.985
+    ],
+    "tipAtImpact": [
+     0.527,
+     0.162,
+     0.107
+    ]
+   },
+   {
+    "windup": 1.714,
+    "start": 1.75,
+    "impact": 1.821,
+    "end": 1.929,
+    "recovery": 2.071,
+    "peakSpeed": 21.494,
+    "dir": [
+     0.028,
+     0.877,
+     -0.48
+    ],
+    "tipAtImpact": [
+     0.364,
+     0.78,
+     -0.654
+    ]
+   }
+  ]
+ },
+ "kv2d_4": {
+  "id": "kv2d_4",
+  "file": "AS_Combo_Attack_05_04_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "combo_v5",
+  "pack": "katv2",
+  "n": 64,
+  "dt": 0.035716,
+  "dur": 2.25,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 137,
+  "srcFps": 60.44,
+  "srcKeys": 6280,
+  "srcTracks": 72,
+  "combo": 17,
+  "step": 4,
+  "rmDist": 2.006,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.006
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.25,
+    "end": 0.357,
+    "recovery": 0.357,
+    "peakSpeed": 32.324,
+    "dir": [
+     0.032,
+     -0.177,
+     -0.984
+    ],
+    "tipAtImpact": [
+     0.527,
+     0.159,
+     0.119
+    ]
+   },
+   {
+    "windup": 1.75,
+    "start": 1.786,
+    "impact": 1.822,
+    "end": 1.893,
+    "recovery": 1.929,
+    "peakSpeed": 24.516,
+    "dir": [
+     -0.747,
+     -0.653,
+     0.125
+    ],
+    "tipAtImpact": [
+     0.914,
+     0.733,
+     0.141
+    ]
+   }
+  ]
+ },
+ "speed_kat1": {
+  "id": "speed_kat1",
+  "file": "AS_Attack_Speed_Katana_All_Seq",
+  "cat": "COMBATE",
+  "sub": "iaido_veloz",
+  "pack": "katv2",
+  "n": 107,
+  "dt": 0.03585,
+  "dur": 3.8,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 230,
+  "srcFps": 60.26,
+  "srcKeys": 11213,
+  "srcTracks": 72,
+  "rmDist": 4.692,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.692
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.143,
+    "impact": 0.43,
+    "end": 0.932,
+    "recovery": 1.004,
+    "peakSpeed": 54.71,
+    "dir": [
+     0.524,
+     -0.191,
+     -0.83
+    ],
+    "tipAtImpact": [
+     0.591,
+     2.08,
+     0.933
+    ]
+   },
+   {
+    "windup": 1.04,
+    "start": 1.111,
+    "impact": 1.183,
+    "end": 1.291,
+    "recovery": 1.326,
+    "peakSpeed": 39.626,
+    "dir": [
+     0.639,
+     -0.619,
+     0.456
+    ],
+    "tipAtImpact": [
+     0.985,
+     3.096,
+     -0.11
+    ]
+   }
+  ]
+ },
+ "speed_kat2": {
+  "id": "speed_kat2",
+  "file": "AS_Attack_Speed_Katana_All_V02_Seq",
+  "cat": "COMBATE",
+  "sub": "iaido_veloz",
+  "pack": "katv2",
+  "n": 71,
+  "dt": 0.035478,
+  "dur": 2.483,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 151,
+  "srcFps": 60.4,
+  "srcKeys": 7293,
+  "srcTracks": 72,
+  "rmDist": 4.692,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.692
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.142,
+    "impact": 0.426,
+    "end": 0.603,
+    "recovery": 0.993,
+    "peakSpeed": 59.296,
+    "dir": [
+     0.051,
+     -0.172,
+     -0.984
+    ],
+    "tipAtImpact": [
+     0.503,
+     1.962,
+     1.149
+    ]
+   },
+   {
+    "windup": 1.064,
+    "start": 1.135,
+    "impact": 1.206,
+    "end": 1.277,
+    "recovery": 1.313,
+    "peakSpeed": 41.53,
+    "dir": [
+     0.471,
+     -0.852,
+     0.228
+    ],
+    "tipAtImpact": [
+     0.909,
+     2.922,
+     -0.395
+    ]
+   }
+  ]
+ },
+ "power_v1": {
+  "id": "power_v1",
+  "file": "AS_Power_Attack_Seq",
+  "cat": "COMBATE",
+  "sub": "corte_brutal",
+  "pack": "katv2",
+  "n": 141,
+  "dt": 0.035596,
+  "dur": 4.983,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 301,
+  "srcFps": 60.2,
+  "srcKeys": 15335,
+  "srcTracks": 72,
+  "rmDist": 0.0,
+  "rmEnd": [
+   -0.0,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 1.068,
+    "start": 1.103,
+    "impact": 1.21,
+    "end": 1.958,
+    "recovery": 1.958,
+    "peakSpeed": 56.918,
+    "dir": [
+     -0.789,
+     0.425,
+     -0.444
+    ],
+    "tipAtImpact": [
+     0.822,
+     0.712,
+     -0.23
+    ]
+   }
+  ]
+ },
+ "jump_start": {
+  "id": "jump_start",
+  "file": "AS_Jump_Combat_Start_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "pulo",
+  "pack": "katv2",
+  "n": 12,
+  "dt": 0.036422,
+  "dur": 0.401,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 26,
+  "srcFps": 62.4,
+  "srcKeys": 1770,
+  "srcTracks": 72
+ },
+ "jump_start_f": {
+  "id": "jump_start_f",
+  "file": "AS_Jump_Combat_Start_F_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "pulo",
+  "pack": "katv2",
+  "n": 22,
+  "dt": 0.034938,
+  "dur": 0.734,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 46,
+  "srcFps": 61.33,
+  "srcKeys": 2858,
+  "srcTracks": 72
+ },
+ "jump_loop": {
+  "id": "jump_loop",
+  "file": "AS_Jump_Combat_Loop_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "pulo_ar",
+  "pack": "katv2",
+  "n": 10,
+  "dt": 0.035273,
+  "dur": 0.317,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 21,
+  "srcFps": 63.0,
+  "srcKeys": 1309,
+  "srcTracks": 72
+ },
+ "jump_end": {
+  "id": "jump_end",
+  "file": "AS_Jump_Combat_End_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "pulo_pouso",
+  "pack": "katv2",
+  "n": 17,
+  "dt": 0.035446,
+  "dur": 0.567,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 36,
+  "srcFps": 61.71,
+  "srcKeys": 2067,
+  "srcTracks": 72
+ },
+ "double_jump": {
+  "id": "double_jump",
+  "file": "AS_Double_Jump_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "pulo_duplo",
+  "pack": "katv2",
+  "n": 15,
+  "dt": 0.034562,
+  "dur": 0.484,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 31,
+  "srcFps": 62.0,
+  "srcKeys": 1232,
+  "srcTracks": 72
+ },
+ "run_attack_1": {
+  "id": "run_attack_1",
+  "file": "Run_Attack_01_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_correndo",
+  "pack": "katana",
+  "n": 58,
+  "dt": 0.035967,
+  "dur": 2.05,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 125,
+  "srcFps": 60.48,
+  "srcKeys": 6546,
+  "srcTracks": 70,
+  "rmDist": 8.384,
+  "rmEnd": [
+   0.0,
+   0.0,
+   8.384
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.216,
+    "impact": 0.288,
+    "end": 0.468,
+    "recovery": 0.504,
+    "peakSpeed": 25.369,
+    "dir": [
+     -0.982,
+     -0.099,
+     0.162
+    ],
+    "tipAtImpact": [
+     -0.208,
+     -0.23,
+     0.791
+    ]
+   }
+  ]
+ },
+ "run_attack_2": {
+  "id": "run_attack_2",
+  "file": "Run_Attack_02_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_correndo",
+  "pack": "katana",
+  "n": 50,
+  "dt": 0.036058,
+  "dur": 1.767,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 108,
+  "srcFps": 60.56,
+  "srcKeys": 5696,
+  "srcTracks": 70,
+  "rmDist": 6.546,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.546
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.072,
+    "impact": 0.144,
+    "end": 0.469,
+    "recovery": 0.541,
+    "peakSpeed": 18.664,
+    "dir": [
+     0.684,
+     0.703,
+     -0.195
+    ],
+    "tipAtImpact": [
+     0.522,
+     0.14,
+     0.109
+    ]
+   }
+  ]
+ },
+ "attack_up": {
+  "id": "attack_up",
+  "file": "Attack_Up_01_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_ascendente",
+  "pack": "katana",
+  "n": 42,
+  "dt": 0.03537,
+  "dur": 1.45,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 89,
+  "srcFps": 60.68,
+  "srcKeys": 4474,
+  "srcTracks": 70,
+  "rmDist": 1.462,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.462
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.389,
+    "end": 0.495,
+    "recovery": 0.531,
+    "peakSpeed": 21.003,
+    "dir": [
+     -0.097,
+     0.683,
+     -0.724
+    ],
+    "tipAtImpact": [
+     -1.164,
+     1.279,
+     0.522
+    ]
+   }
+  ]
+ },
+ "power_start": {
+  "id": "power_start",
+  "file": "Power_Attack_Start_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_pesado_carga",
+  "pack": "katana",
+  "n": 10,
+  "dt": 0.035273,
+  "dur": 0.317,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 21,
+  "srcFps": 63.0,
+  "srcKeys": 1378,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.035,
+    "start": 0.141,
+    "impact": 0.212,
+    "end": 0.317,
+    "recovery": 0.317,
+    "peakSpeed": 18.818,
+    "dir": [
+     0.509,
+     -0.345,
+     0.789
+    ],
+    "tipAtImpact": [
+     -0.252,
+     -0.192,
+     0.199
+    ]
+   }
+  ]
+ },
+ "power_loop": {
+  "id": "power_loop",
+  "file": "Power_Attack_Loop_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_pesado_carga",
+  "pack": "katana",
+  "n": 22,
+  "dt": 0.034938,
+  "dur": 0.734,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 46,
+  "srcFps": 61.33,
+  "srcKeys": 2407,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.11,
+    "start": 0.205,
+    "impact": 0.33,
+    "end": 0.455,
+    "recovery": 0.572,
+    "peakSpeed": 8.0,
+    "dir": [
+     1,
+     0,
+     0
+    ],
+    "tipAtImpact": [
+     0,
+     1.2,
+     0.9
+    ]
+   }
+  ]
+ },
+ "power_end": {
+  "id": "power_end",
+  "file": "Power_Attack_End_Seq",
+  "cat": "COMBATE",
+  "sub": "ataque_pesado",
+  "pack": "katana",
+  "n": 65,
+  "dt": 0.035939,
+  "dur": 2.3,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 140,
+  "srcFps": 60.43,
+  "srcKeys": 6743,
+  "srcTracks": 70,
+  "rmDist": 2.546,
+  "rmEnd": [
+   -0.0,
+   0.0,
+   2.546
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.431,
+    "end": 1.042,
+    "recovery": 1.078,
+    "peakSpeed": 55.409,
+    "dir": [
+     0.302,
+     0.369,
+     0.879
+    ],
+    "tipAtImpact": [
+     -1.854,
+     1.321,
+     0.314
+    ]
+   }
+  ]
+ },
+ "counter_l": {
+  "id": "counter_l",
+  "file": "Parry_Counter_Attack_L_Seq",
+  "cat": "DEFESA",
+  "sub": "contra_ataque",
+  "pack": "katana",
+  "n": 52,
+  "dt": 0.035624,
+  "dur": 1.817,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 111,
+  "srcFps": 60.55,
+  "srcKeys": 5973,
+  "srcTracks": 70,
+  "rmDist": 4.296,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.296
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.071,
+    "recovery": 0.748,
+    "peakSpeed": 23.88,
+    "dir": [
+     0.93,
+     0.082,
+     -0.359
+    ],
+    "tipAtImpact": [
+     0.995,
+     1.216,
+     0.652
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.249,
+    "impact": 0.321,
+    "end": 0.712,
+    "recovery": 0.748,
+    "peakSpeed": 24.772,
+    "dir": [
+     -0.729,
+     -0.677,
+     0.102
+    ],
+    "tipAtImpact": [
+     0.854,
+     0.915,
+     -0.474
+    ]
+   }
+  ]
+ },
+ "counter_r": {
+  "id": "counter_r",
+  "file": "Parry_Counter_Attack_R_Seq",
+  "cat": "DEFESA",
+  "sub": "contra_ataque",
+  "pack": "katana",
+  "n": 52,
+  "dt": 0.035624,
+  "dur": 1.817,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 111,
+  "srcFps": 60.55,
+  "srcKeys": 5873,
+  "srcTracks": 70,
+  "rmDist": 3.725,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.725
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.142,
+    "recovery": 0.285,
+    "peakSpeed": 24.956,
+    "dir": [
+     -0.072,
+     -0.334,
+     -0.94
+    ],
+    "tipAtImpact": [
+     -0.914,
+     0.611,
+     0.284
+    ]
+   },
+   {
+    "windup": 0.392,
+    "start": 0.499,
+    "impact": 0.641,
+    "end": 0.712,
+    "recovery": 0.748,
+    "peakSpeed": 21.866,
+    "dir": [
+     -0.498,
+     0.256,
+     -0.828
+    ],
+    "tipAtImpact": [
+     -0.809,
+     0.034,
+     0.538
+    ]
+   }
+  ]
+ },
+ "block_start": {
+  "id": "block_start",
+  "file": "Block_Start_Seq",
+  "cat": "DEFESA",
+  "sub": "bloqueio",
+  "pack": "katana",
+  "n": 12,
+  "dt": 0.036422,
+  "dur": 0.401,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 26,
+  "srcFps": 62.4,
+  "srcKeys": 1579,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.073,
+    "start": 0.146,
+    "impact": 0.255,
+    "end": 0.364,
+    "recovery": 0.364,
+    "peakSpeed": 16.832,
+    "dir": [
+     -0.503,
+     0.571,
+     0.649
+    ],
+    "tipAtImpact": [
+     -0.746,
+     0.09,
+     0.229
+    ]
+   }
+  ]
+ },
+ "block_loop": {
+  "id": "block_loop",
+  "file": "Block_Loop_Seq",
+  "cat": "DEFESA",
+  "sub": "bloqueio",
+  "pack": "katana",
+  "n": 39,
+  "dt": 0.071494,
+  "dur": 2.717,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 165,
+  "srcFps": 60.37,
+  "srcKeys": 8427,
+  "srcTracks": 70
+ },
+ "block_end": {
+  "id": "block_end",
+  "file": "Block_End_Seq",
+  "cat": "DEFESA",
+  "sub": "bloqueio",
+  "pack": "katana",
+  "n": 22,
+  "dt": 0.035731,
+  "dur": 0.75,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 47,
+  "srcFps": 61.3,
+  "srcKeys": 2597,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.107,
+    "end": 0.429,
+    "recovery": 0.536,
+    "peakSpeed": 11.593,
+    "dir": [
+     -0.126,
+     -0.694,
+     -0.709
+    ],
+    "tipAtImpact": [
+     -1.056,
+     0.77,
+     0.73
+    ]
+   }
+  ]
+ },
+ "block_hit": {
+  "id": "block_hit",
+  "file": "Block_Hit_Seq",
+  "cat": "DEFESA",
+  "sub": "bloqueio_impacto",
+  "pack": "katana",
+  "n": 24,
+  "dt": 0.035521,
+  "dur": 0.817,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 51,
+  "srcFps": 61.2,
+  "srcKeys": 2781,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.071,
+    "recovery": 0.781,
+    "peakSpeed": 3.232,
+    "dir": [
+     0.526,
+     0.827,
+     -0.199
+    ],
+    "tipAtImpact": [
+     -0.488,
+     1.732,
+     1.138
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.497,
+    "impact": 0.568,
+    "end": 0.675,
+    "recovery": 0.781,
+    "peakSpeed": 1.959,
+    "dir": [
+     -0.947,
+     -0.321,
+     -0.014
+    ],
+    "tipAtImpact": [
+     -0.462,
+     1.582,
+     1.251
+    ]
+   }
+  ]
+ },
+ "block_hit2": {
+  "id": "block_hit2",
+  "file": "Block_Hit_2_Seq",
+  "cat": "DEFESA",
+  "sub": "bloqueio_impacto",
+  "pack": "katana",
+  "n": 24,
+  "dt": 0.035521,
+  "dur": 0.817,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 51,
+  "srcFps": 61.2,
+  "srcKeys": 2948,
+  "srcTracks": 70,
+  "rmDist": 0.615,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -0.615
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.071,
+    "recovery": 0.781,
+    "peakSpeed": 3.565,
+    "dir": [
+     0.473,
+     0.863,
+     -0.179
+    ],
+    "tipAtImpact": [
+     -0.488,
+     1.766,
+     1.138
+    ]
+   }
+  ]
+ },
+ "block_break": {
+  "id": "block_break",
+  "file": "Block_Hit_Break_Seq",
+  "cat": "DEFESA",
+  "sub": "quebra_de_defesa",
+  "pack": "katana",
+  "n": 29,
+  "dt": 0.035129,
+  "dur": 0.984,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 61,
+  "srcFps": 61.0,
+  "srcKeys": 3527,
+  "srcTracks": 70,
+  "rmDist": 1.071,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -1.071
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.141,
+    "end": 0.422,
+    "recovery": 0.527,
+    "peakSpeed": 17.547,
+    "dir": [
+     -0.861,
+     -0.22,
+     -0.458
+    ],
+    "tipAtImpact": [
+     -0.719,
+     2.181,
+     0.303
+    ]
+   }
+  ]
+ },
+ "parry_l": {
+  "id": "parry_l",
+  "file": "Parry_L_Seq",
+  "cat": "DEFESA",
+  "sub": "parry",
+  "pack": "katana",
+  "n": 26,
+  "dt": 0.036012,
+  "dur": 0.9,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 56,
+  "srcFps": 61.09,
+  "srcKeys": 2994,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.072,
+    "recovery": 0.54,
+    "peakSpeed": 23.485,
+    "dir": [
+     0.928,
+     0.079,
+     -0.364
+    ],
+    "tipAtImpact": [
+     1.004,
+     1.24,
+     0.637
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.288,
+    "impact": 0.36,
+    "end": 0.468,
+    "recovery": 0.54,
+    "peakSpeed": 17.334,
+    "dir": [
+     -0.178,
+     -0.96,
+     0.216
+    ],
+    "tipAtImpact": [
+     0.547,
+     1.13,
+     -0.719
+    ]
+   }
+  ]
+ },
+ "parry_r": {
+  "id": "parry_r",
+  "file": "Parry_R_Seq",
+  "cat": "DEFESA",
+  "sub": "parry",
+  "pack": "katana",
+  "n": 26,
+  "dt": 0.036012,
+  "dur": 0.9,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 56,
+  "srcFps": 61.09,
+  "srcKeys": 2909,
+  "srcTracks": 70,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.144,
+    "recovery": 0.18,
+    "peakSpeed": 24.905,
+    "dir": [
+     -0.057,
+     -0.344,
+     -0.937
+    ],
+    "tipAtImpact": [
+     -0.916,
+     0.613,
+     0.273
+    ]
+   }
+  ]
+ },
+ "dodge_F": {
+  "id": "dodge_F",
+  "file": "Dodge_Combat_F_Seq",
+  "cat": "DEFESA",
+  "sub": "esquiva",
+  "pack": "katana",
+  "n": 38,
+  "dt": 0.035591,
+  "dur": 1.317,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 81,
+  "srcFps": 60.75,
+  "srcKeys": 4702,
+  "srcTracks": 70,
+  "rmDist": 5.172,
+  "rmEnd": [
+   0.0,
+   0.0,
+   5.172
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.071,
+    "end": 0.569,
+    "recovery": 1.139,
+    "peakSpeed": 9.666,
+    "dir": [
+     -0.73,
+     -0.361,
+     -0.58
+    ],
+    "tipAtImpact": [
+     0.401,
+     0.191,
+     -0.19
+    ]
+   }
+  ]
+ },
+ "dodge_B": {
+  "id": "dodge_B",
+  "file": "Dodge_Combat_B_Seq",
+  "cat": "DEFESA",
+  "sub": "esquiva",
+  "pack": "katana",
+  "n": 38,
+  "dt": 0.035591,
+  "dur": 1.317,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 81,
+  "srcFps": 60.75,
+  "srcKeys": 5039,
+  "srcTracks": 70,
+  "rmDist": 3.959,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -3.959
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.32,
+    "recovery": 1.281,
+    "peakSpeed": 8.475,
+    "dir": [
+     -0.767,
+     -0.628,
+     -0.136
+    ],
+    "tipAtImpact": [
+     0.508,
+     0.26,
+     0.156
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.463,
+    "impact": 0.498,
+    "end": 0.569,
+    "recovery": 1.281,
+    "peakSpeed": 4.827,
+    "dir": [
+     -0.406,
+     -0.86,
+     0.31
+    ],
+    "tipAtImpact": [
+     -0.123,
+     0.068,
+     -0.859
+    ]
+   }
+  ]
+ },
+ "dodge_L": {
+  "id": "dodge_L",
+  "file": "Dodge_Combat_L_Seq",
+  "cat": "DEFESA",
+  "sub": "esquiva",
+  "pack": "katana",
+  "n": 38,
+  "dt": 0.035591,
+  "dur": 1.317,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 81,
+  "srcFps": 60.75,
+  "srcKeys": 4140,
+  "srcTracks": 70,
+  "rmDist": 4.776,
+  "rmEnd": [
+   4.776,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.463,
+    "end": 0.569,
+    "recovery": 0.605,
+    "peakSpeed": 7.834,
+    "dir": [
+     -0.297,
+     -0.594,
+     0.747
+    ],
+    "tipAtImpact": [
+     -0.488,
+     -0.032,
+     -0.232
+    ]
+   },
+   {
+    "windup": 0.747,
+    "start": 0.854,
+    "impact": 0.925,
+    "end": 1.068,
+    "recovery": 1.281,
+    "peakSpeed": 4.856,
+    "dir": [
+     0.539,
+     0.761,
+     -0.36
+    ],
+    "tipAtImpact": [
+     0.021,
+     -0.139,
+     0.213
+    ]
+   }
+  ]
+ },
+ "dodge_R": {
+  "id": "dodge_R",
+  "file": "Dodge_Combat_R_Seq",
+  "cat": "DEFESA",
+  "sub": "esquiva",
+  "pack": "katana",
+  "n": 38,
+  "dt": 0.035591,
+  "dur": 1.317,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 81,
+  "srcFps": 60.75,
+  "srcKeys": 4189,
+  "srcTracks": 70,
+  "rmDist": 4.776,
+  "rmEnd": [
+   -4.776,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.071,
+    "impact": 0.534,
+    "end": 0.641,
+    "recovery": 1.281,
+    "peakSpeed": 12.661,
+    "dir": [
+     -0.811,
+     -0.449,
+     0.376
+    ],
+    "tipAtImpact": [
+     0.62,
+     -0.246,
+     0.366
+    ]
+   }
+  ]
+ },
+ "hit_F": {
+  "id": "hit_F",
+  "file": "Hit_Combat_F_Seq",
+  "cat": "REACOES",
+  "sub": "receber_golpe",
+  "pack": "katana",
+  "n": 24,
+  "dt": 0.035521,
+  "dur": 0.817,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 51,
+  "srcFps": 61.2,
+  "srcKeys": 2826,
+  "srcTracks": 70
+ },
+ "hit_B": {
+  "id": "hit_B",
+  "file": "Hit_Combat_B_Seq",
+  "cat": "REACOES",
+  "sub": "receber_golpe",
+  "pack": "katana",
+  "n": 24,
+  "dt": 0.035521,
+  "dur": 0.817,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 51,
+  "srcFps": 61.2,
+  "srcKeys": 2848,
+  "srcTracks": 70
+ },
+ "hit_L": {
+  "id": "hit_L",
+  "file": "Hit_Combat_L_Seq",
+  "cat": "REACOES",
+  "sub": "receber_golpe",
+  "pack": "katana",
+  "n": 24,
+  "dt": 0.035521,
+  "dur": 0.817,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 51,
+  "srcFps": 61.2,
+  "srcKeys": 2197,
+  "srcTracks": 70
+ },
+ "hit_R": {
+  "id": "hit_R",
+  "file": "Hit_Combat_R_Seq",
+  "cat": "REACOES",
+  "sub": "receber_golpe",
+  "pack": "katana",
+  "n": 24,
+  "dt": 0.035521,
+  "dur": 0.817,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 51,
+  "srcFps": 61.2,
+  "srcKeys": 2743,
+  "srcTracks": 70
+ },
+ "hitL_F": {
+  "id": "hitL_F",
+  "file": "Hit_Large_Combat_F_Seq",
+  "cat": "REACOES",
+  "sub": "recuar_apos_impacto",
+  "pack": "katana",
+  "n": 29,
+  "dt": 0.035129,
+  "dur": 0.984,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 61,
+  "srcFps": 61.0,
+  "srcKeys": 3535,
+  "srcTracks": 70,
+  "rmDist": 1.21,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -1.21
+  ],
+  "rmYaw": 0.0
+ },
+ "hitL_B": {
+  "id": "hitL_B",
+  "file": "Hit_Large_Combat_B_Seq",
+  "cat": "REACOES",
+  "sub": "recuar_apos_impacto",
+  "pack": "katana",
+  "n": 29,
+  "dt": 0.035129,
+  "dur": 0.984,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 61,
+  "srcFps": 61.0,
+  "srcKeys": 3687,
+  "srcTracks": 70,
+  "rmDist": 1.341,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.341
+  ],
+  "rmYaw": 0.0
+ },
+ "hitL_L": {
+  "id": "hitL_L",
+  "file": "Hit_Large_Combat_L_Seq",
+  "cat": "REACOES",
+  "sub": "recuar_apos_impacto",
+  "pack": "katana",
+  "n": 29,
+  "dt": 0.035129,
+  "dur": 0.984,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 61,
+  "srcFps": 61.0,
+  "srcKeys": 3310,
+  "srcTracks": 70,
+  "rmDist": 0.92,
+  "rmEnd": [
+   -0.92,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0
+ },
+ "hitL_R": {
+  "id": "hitL_R",
+  "file": "Hit_Large_Combat_R_Seq",
+  "cat": "REACOES",
+  "sub": "recuar_apos_impacto",
+  "pack": "katana",
+  "n": 29,
+  "dt": 0.035129,
+  "dur": 0.984,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 61,
+  "srcFps": 61.0,
+  "srcKeys": 3599,
+  "srcTracks": 70,
+  "rmDist": 0.751,
+  "rmEnd": [
+   0.751,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0
+ },
+ "death": {
+  "id": "death",
+  "file": "Hit_Combat_Death_Seq",
+  "cat": "REACOES",
+  "sub": "morte",
+  "pack": "katana",
+  "n": 84,
+  "dt": 0.035543,
+  "dur": 2.95,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 179,
+  "srcFps": 60.34,
+  "srcKeys": 11457,
+  "srcTracks": 70,
+  "rmDist": 1.077,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -1.077
+  ],
+  "rmYaw": 0.0
+ },
+ "death_large": {
+  "id": "death_large",
+  "file": "Hit_Large_Combat_Death_Seq",
+  "cat": "REACOES",
+  "sub": "morte",
+  "pack": "katana",
+  "n": 62,
+  "dt": 0.035794,
+  "dur": 2.183,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 133,
+  "srcFps": 60.45,
+  "srcKeys": 6459,
+  "srcTracks": 70,
+  "rmDist": 4.089,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -4.089
+  ],
+  "rmYaw": 0.0
+ },
+ "kd_start": {
+  "id": "kd_start",
+  "file": "Knock_Down_Combat_Start_Seq",
+  "cat": "REACOES",
+  "sub": "cair",
+  "pack": "katana",
+  "n": 29,
+  "dt": 0.035129,
+  "dur": 0.984,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 61,
+  "srcFps": 61.0,
+  "srcKeys": 3786,
+  "srcTracks": 70
+ },
+ "kd_loop": {
+  "id": "kd_loop",
+  "file": "Knock_Down_Combat_Loop_Seq",
+  "cat": "REACOES",
+  "sub": "cair",
+  "pack": "katana",
+  "n": 36,
+  "dt": 0.03572,
+  "dur": 1.25,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 77,
+  "srcFps": 60.79,
+  "srcKeys": 3011,
+  "srcTracks": 70
+ },
+ "kd_end": {
+  "id": "kd_end",
+  "file": "Knock_Down_Combat_End_Seq",
+  "cat": "REACOES",
+  "sub": "cair",
+  "pack": "katana",
+  "n": 42,
+  "dt": 0.03537,
+  "dur": 1.45,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 89,
+  "srcFps": 60.68,
+  "srcKeys": 4764,
+  "srcTracks": 70
+ },
+ "kd_death": {
+  "id": "kd_death",
+  "file": "Knock_Down_Combat_Death_Seq",
+  "cat": "REACOES",
+  "sub": "morte",
+  "pack": "katana",
+  "n": 53,
+  "dt": 0.03558,
+  "dur": 1.85,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 113,
+  "srcFps": 60.54,
+  "srcKeys": 6807,
+  "srcTracks": 70,
+  "rmDist": 1.158,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -1.158
+  ],
+  "rmYaw": 0.0
+ },
+ "getup": {
+  "id": "getup",
+  "file": "Get_Up_Combat_Seq",
+  "cat": "REACOES",
+  "sub": "levantar",
+  "pack": "katana",
+  "n": 61,
+  "dt": 0.035835,
+  "dur": 2.15,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 131,
+  "srcFps": 60.46,
+  "srcKeys": 6883,
+  "srcTracks": 70
+ },
+ "exec_1": {
+  "id": "exec_1",
+  "file": "Execution_01_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao",
+  "pack": "katana",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 5343,
+  "srcTracks": 70,
+  "pair": "exec_t1",
+  "rmDist": 0.918,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.918
+  ],
+  "rmYaw": -180.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.215,
+    "end": 0.323,
+    "recovery": 0.61,
+    "peakSpeed": 23.036,
+    "dir": [
+     0.154,
+     0.06,
+     0.986
+    ],
+    "tipAtImpact": [
+     0.278,
+     0.195,
+     -0.655
+    ]
+   }
+  ]
+ },
+ "exec_t1": {
+  "id": "exec_t1",
+  "file": "Execution_Target_01_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_alvo",
+  "pack": "katana",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 2445,
+  "srcTracks": 70,
+  "pairOf": "exec_1",
+  "swings": [
+   {
+    "windup": 0.179,
+    "start": 0.251,
+    "impact": 0.251,
+    "end": 0.359,
+    "recovery": 1.184,
+    "peakSpeed": 10.034,
+    "dir": [
+     -0.808,
+     0.589,
+     0.003
+    ],
+    "tipAtImpact": [
+     -0.355,
+     0.625,
+     -1.237
+    ]
+   },
+   {
+    "windup": 0.179,
+    "start": 0.574,
+    "impact": 0.682,
+    "end": 0.933,
+    "recovery": 1.184,
+    "peakSpeed": 18.261,
+    "dir": [
+     -0.158,
+     -0.288,
+     0.944
+    ],
+    "tipAtImpact": [
+     -1.398,
+     2.413,
+     0.555
+    ]
+   }
+  ]
+ },
+ "exec_2": {
+  "id": "exec_2",
+  "file": "Execution_02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao",
+  "pack": "katana",
+  "n": 53,
+  "dt": 0.03558,
+  "dur": 1.85,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 113,
+  "srcFps": 60.54,
+  "srcKeys": 5139,
+  "srcTracks": 70,
+  "pair": "exec_t2",
+  "rmDist": 3.978,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.978
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.783,
+    "start": 0.818,
+    "impact": 0.889,
+    "end": 0.996,
+    "recovery": 0.996,
+    "peakSpeed": 33.279,
+    "dir": [
+     -0.104,
+     -0.994,
+     0.038
+    ],
+    "tipAtImpact": [
+     0.25,
+     2.701,
+     -1.131
+    ]
+   }
+  ]
+ },
+ "exec_t2": {
+  "id": "exec_t2",
+  "file": "Execution_Target_02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_alvo",
+  "pack": "katana",
+  "n": 53,
+  "dt": 0.03558,
+  "dur": 1.85,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 113,
+  "srcFps": 60.54,
+  "srcKeys": 2271,
+  "srcTracks": 70,
+  "pairOf": "exec_2",
+  "rmDist": 1.836,
+  "rmEnd": [
+   0.303,
+   0.0,
+   -1.811
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.356,
+    "start": 0.391,
+    "impact": 0.427,
+    "end": 0.676,
+    "recovery": 0.889,
+    "peakSpeed": 16.23,
+    "dir": [
+     -0.553,
+     -0.132,
+     0.823
+    ],
+    "tipAtImpact": [
+     -0.294,
+     0.365,
+     -0.994
+    ]
+   }
+  ]
+ },
+ "exec_3": {
+  "id": "exec_3",
+  "file": "Execution_03_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao",
+  "pack": "katana",
+  "n": 43,
+  "dt": 0.036115,
+  "dur": 1.517,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 93,
+  "srcFps": 60.65,
+  "srcKeys": 5349,
+  "srcTracks": 70,
+  "pair": "exec_t3",
+  "rmDist": 3.764,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.764
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.217,
+    "end": 0.289,
+    "recovery": 0.758,
+    "peakSpeed": 22.417,
+    "dir": [
+     0.147,
+     0.053,
+     0.988
+    ],
+    "tipAtImpact": [
+     0.264,
+     0.182,
+     -0.64
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.433,
+    "impact": 0.506,
+    "end": 0.722,
+    "recovery": 0.758,
+    "peakSpeed": 18.093,
+    "dir": [
+     -0.537,
+     0.542,
+     -0.647
+    ],
+    "tipAtImpact": [
+     0.182,
+     1.676,
+     -0.118
+    ]
+   }
+  ]
+ },
+ "exec_t3": {
+  "id": "exec_t3",
+  "file": "Execution_Target_03_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_alvo",
+  "pack": "katana",
+  "n": 43,
+  "dt": 0.036115,
+  "dur": 1.517,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 93,
+  "srcFps": 60.65,
+  "srcKeys": 2613,
+  "srcTracks": 70,
+  "pairOf": "exec_3",
+  "rmDist": 2.201,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -2.201
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.253,
+    "start": 0.325,
+    "impact": 0.325,
+    "end": 0.397,
+    "recovery": 1.047,
+    "peakSpeed": 13.353,
+    "dir": [
+     -0.585,
+     0.323,
+     0.744
+    ],
+    "tipAtImpact": [
+     -0.46,
+     0.711,
+     -1.115
+    ]
+   },
+   {
+    "windup": 0.253,
+    "start": 0.578,
+    "impact": 0.65,
+    "end": 0.831,
+    "recovery": 1.047,
+    "peakSpeed": 28.751,
+    "dir": [
+     -0.015,
+     -0.839,
+     -0.544
+    ],
+    "tipAtImpact": [
+     -0.786,
+     1.814,
+     0.265
+    ]
+   }
+  ]
+ },
+ "exec_4": {
+  "id": "exec_4",
+  "file": "AS_Execution_01_V02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_v2",
+  "pack": "katv2",
+  "n": 57,
+  "dt": 0.035419,
+  "dur": 1.983,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 121,
+  "srcFps": 60.5,
+  "srcKeys": 5591,
+  "srcTracks": 72,
+  "pair": "exec_t4",
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.106,
+    "end": 0.177,
+    "recovery": 0.213,
+    "peakSpeed": 35.832,
+    "dir": [
+     -0.116,
+     -0.135,
+     -0.984
+    ],
+    "tipAtImpact": [
+     -0.291,
+     0.332,
+     0.756
+    ]
+   },
+   {
+    "windup": 0.248,
+    "start": 0.319,
+    "impact": 0.354,
+    "end": 0.673,
+    "recovery": 0.744,
+    "peakSpeed": 40.267,
+    "dir": [
+     -0.603,
+     0.671,
+     0.431
+    ],
+    "tipAtImpact": [
+     0.241,
+     -0.651,
+     0.114
+    ]
+   }
+  ]
+ },
+ "exec_t4": {
+  "id": "exec_t4",
+  "file": "AS_Execution_Target_01_V02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_alvo",
+  "pack": "katv2",
+  "n": 57,
+  "dt": 0.035419,
+  "dur": 1.983,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 121,
+  "srcFps": 60.5,
+  "srcKeys": 2732,
+  "srcTracks": 72,
+  "pairOf": "exec_4",
+  "swings": [
+   {
+    "windup": 0.177,
+    "start": 0.213,
+    "impact": 0.213,
+    "end": 0.283,
+    "recovery": 0.319,
+    "peakSpeed": 14.852,
+    "dir": [
+     -0.626,
+     0.095,
+     -0.774
+    ],
+    "tipAtImpact": [
+     0.619,
+     0.596,
+     -0.192
+    ]
+   },
+   {
+    "windup": 0.638,
+    "start": 0.673,
+    "impact": 0.708,
+    "end": 0.779,
+    "recovery": 0.885,
+    "peakSpeed": 23.852,
+    "dir": [
+     -0.205,
+     -0.97,
+     0.131
+    ],
+    "tipAtImpact": [
+     0.635,
+     0.302,
+     0.037
+    ]
+   }
+  ]
+ },
+ "exec_5": {
+  "id": "exec_5",
+  "file": "AS_Execution_02_V02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_v2",
+  "pack": "katv2",
+  "n": 62,
+  "dt": 0.035794,
+  "dur": 2.183,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 133,
+  "srcFps": 60.45,
+  "srcKeys": 5943,
+  "srcTracks": 72,
+  "pair": "exec_t5",
+  "rmDist": 0.578,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.578
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.143,
+    "end": 0.215,
+    "recovery": 0.251,
+    "peakSpeed": 20.685,
+    "dir": [
+     -0.469,
+     -0.048,
+     0.882
+    ],
+    "tipAtImpact": [
+     0.48,
+     -0.059,
+     -0.325
+    ]
+   },
+   {
+    "windup": 0.609,
+    "start": 0.609,
+    "impact": 0.644,
+    "end": 0.752,
+    "recovery": 0.752,
+    "peakSpeed": 22.061,
+    "dir": [
+     -0.14,
+     0.255,
+     -0.957
+    ],
+    "tipAtImpact": [
+     -0.471,
+     0.182,
+     1.126
+    ]
+   }
+  ]
+ },
+ "exec_t5": {
+  "id": "exec_t5",
+  "file": "AS_Execution_Target_02_V02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_alvo",
+  "pack": "katv2",
+  "n": 62,
+  "dt": 0.035794,
+  "dur": 2.183,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 133,
+  "srcFps": 60.45,
+  "srcKeys": 5415,
+  "srcTracks": 72,
+  "pairOf": "exec_5",
+  "swings": [
+   {
+    "windup": 0.107,
+    "start": 0.179,
+    "impact": 0.179,
+    "end": 0.215,
+    "recovery": 0.251,
+    "peakSpeed": 9.076,
+    "dir": [
+     -0.705,
+     -0.224,
+     -0.673
+    ],
+    "tipAtImpact": [
+     0.528,
+     0.484,
+     -0.222
+    ]
+   },
+   {
+    "windup": 0.609,
+    "start": 0.644,
+    "impact": 0.68,
+    "end": 0.787,
+    "recovery": 1.002,
+    "peakSpeed": 19.878,
+    "dir": [
+     -0.919,
+     -0.317,
+     -0.234
+    ],
+    "tipAtImpact": [
+     0.478,
+     0.904,
+     -0.618
+    ]
+   },
+   {
+    "windup": 1.36,
+    "start": 1.432,
+    "impact": 1.468,
+    "end": 1.754,
+    "recovery": 2.04,
+    "peakSpeed": 17.824,
+    "dir": [
+     -0.075,
+     -0.62,
+     0.781
+    ],
+    "tipAtImpact": [
+     0.049,
+     0.45,
+     0.073
+    ]
+   }
+  ]
+ },
+ "exec_6": {
+  "id": "exec_6",
+  "file": "AS_Execution_03_V02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_v2",
+  "pack": "katv2",
+  "n": 69,
+  "dt": 0.035541,
+  "dur": 2.417,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 147,
+  "srcFps": 60.41,
+  "srcKeys": 6827,
+  "srcTracks": 72,
+  "pair": "exec_t6",
+  "rmDist": 1.193,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.193
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.213,
+    "impact": 0.462,
+    "end": 0.533,
+    "recovery": 0.569,
+    "peakSpeed": 18.866,
+    "dir": [
+     -0.451,
+     -0.56,
+     0.694
+    ],
+    "tipAtImpact": [
+     0.766,
+     1.048,
+     -0.545
+    ]
+   },
+   {
+    "windup": 1.066,
+    "start": 1.066,
+    "impact": 1.137,
+    "end": 1.173,
+    "recovery": 1.208,
+    "peakSpeed": 11.744,
+    "dir": [
+     0.343,
+     0.03,
+     -0.939
+    ],
+    "tipAtImpact": [
+     0.521,
+     0.379,
+     -0.026
+    ]
+   }
+  ]
+ },
+ "exec_t6": {
+  "id": "exec_t6",
+  "file": "AS_Execution_Target_03_V02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "execucao_alvo",
+  "pack": "katv2",
+  "n": 69,
+  "dt": 0.035541,
+  "dur": 2.417,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 147,
+  "srcFps": 60.41,
+  "srcKeys": 5957,
+  "srcTracks": 72,
+  "pairOf": "exec_6",
+  "swings": [
+   {
+    "windup": 1.919,
+    "start": 1.955,
+    "impact": 2.026,
+    "end": 2.132,
+    "recovery": 2.204,
+    "peakSpeed": 15.589,
+    "dir": [
+     -0.337,
+     -0.506,
+     0.794
+    ],
+    "tipAtImpact": [
+     -0.219,
+     -0.441,
+     0.594
+    ]
+   }
+  ]
+ },
+ "ff_strike_f1": {
+  "id": "ff_strike_f1",
+  "file": "AS_LongStrike_Front_01",
+  "cat": "COMBATE",
+  "sub": "freeflow_golpe",
+  "pack": "freeflow",
+  "n": 50,
+  "dt": 0.036067,
+  "dur": 1.767,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 55,
+  "srcFps": 30.56,
+  "srcKeys": 3661,
+  "srcTracks": 68,
+  "combo": 8,
+  "step": 1,
+  "rmDist": 4.949,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.949
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.216,
+    "impact": 0.252,
+    "end": 0.289,
+    "recovery": 1.01,
+    "peakSpeed": 6.603,
+    "dir": [
+     0.306,
+     0.947,
+     0.1
+    ],
+    "tipAtImpact": [
+     -0.422,
+     0.77,
+     0.171
+    ]
+   },
+   {
+    "windup": 0.036,
+    "start": 0.433,
+    "impact": 0.505,
+    "end": 0.613,
+    "recovery": 1.01,
+    "peakSpeed": 13.122,
+    "dir": [
+     -0.041,
+     -0.058,
+     0.997
+    ],
+    "tipAtImpact": [
+     -0.296,
+     1.906,
+     0.156
+    ]
+   }
+  ]
+ },
+ "ff_strike_f2": {
+  "id": "ff_strike_f2",
+  "file": "AS_LongStrike_Front_02",
+  "cat": "COMBATE",
+  "sub": "freeflow_golpe",
+  "pack": "freeflow",
+  "n": 64,
+  "dt": 0.035986,
+  "dur": 2.267,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 70,
+  "srcFps": 30.43,
+  "srcKeys": 4289,
+  "srcTracks": 68,
+  "combo": 8,
+  "step": 2,
+  "rmDist": 4.948,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.948
+  ],
+  "rmYaw": 90.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.072,
+    "end": 0.216,
+    "recovery": 1.152,
+    "peakSpeed": 4.273,
+    "dir": [
+     -0.257,
+     0.878,
+     0.403
+    ],
+    "tipAtImpact": [
+     -0.325,
+     1.119,
+     0.19
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.36,
+    "impact": 0.396,
+    "end": 0.972,
+    "recovery": 1.152,
+    "peakSpeed": 8.966,
+    "dir": [
+     0.608,
+     -0.732,
+     -0.308
+    ],
+    "tipAtImpact": [
+     -0.06,
+     1.318,
+     0.793
+    ]
+   }
+  ]
+ },
+ "ff_strike_l1": {
+  "id": "ff_strike_l1",
+  "file": "AS_LongStrike_Left_01",
+  "cat": "COMBATE",
+  "sub": "freeflow_golpe",
+  "pack": "freeflow",
+  "n": 36,
+  "dt": 0.035263,
+  "dur": 1.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 39,
+  "srcFps": 30.79,
+  "srcKeys": 2448,
+  "srcTracks": 68,
+  "combo": 8,
+  "step": 3,
+  "rmDist": 4.949,
+  "rmEnd": [
+   4.949,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 90.0,
+  "swings": [
+   {
+    "windup": 0.317,
+    "start": 0.388,
+    "impact": 0.599,
+    "end": 0.741,
+    "recovery": 0.776,
+    "peakSpeed": 16.158,
+    "dir": [
+     0.599,
+     -0.638,
+     -0.483
+    ],
+    "tipAtImpact": [
+     0.521,
+     1.723,
+     0.311
+    ]
+   }
+  ]
+ },
+ "ff_strike_r1": {
+  "id": "ff_strike_r1",
+  "file": "AS_LongStrike_Right_01",
+  "cat": "COMBATE",
+  "sub": "freeflow_golpe",
+  "pack": "freeflow",
+  "n": 36,
+  "dt": 0.035263,
+  "dur": 1.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 39,
+  "srcFps": 30.79,
+  "srcKeys": 2272,
+  "srcTracks": 68,
+  "combo": 8,
+  "step": 4,
+  "rmDist": 4.949,
+  "rmEnd": [
+   -4.949,
+   0.0,
+   0.0
+  ],
+  "rmYaw": -90.0,
+  "swings": [
+   {
+    "windup": 0.176,
+    "start": 0.212,
+    "impact": 0.282,
+    "end": 0.564,
+    "recovery": 1.199,
+    "peakSpeed": 8.055,
+    "dir": [
+     -0.53,
+     0.808,
+     0.258
+    ],
+    "tipAtImpact": [
+     -0.112,
+     1.153,
+     0.615
+    ]
+   }
+  ]
+ },
+ "ff_strike_l2": {
+  "id": "ff_strike_l2",
+  "file": "AS_LongStrike_Left_02",
+  "cat": "COMBATE",
+  "sub": "freeflow_golpe",
+  "pack": "freeflow",
+  "n": 65,
+  "dt": 0.035945,
+  "dur": 2.3,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 71,
+  "srcFps": 30.43,
+  "srcKeys": 2318,
+  "srcTracks": 68,
+  "rmDist": 4.949,
+  "rmEnd": [
+   4.949,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 90.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.288,
+    "end": 0.395,
+    "recovery": 0.971,
+    "peakSpeed": 11.439,
+    "dir": [
+     -0.334,
+     0.764,
+     -0.552
+    ],
+    "tipAtImpact": [
+     -0.702,
+     0.849,
+     -0.107
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.647,
+    "impact": 0.719,
+    "end": 0.827,
+    "recovery": 0.971,
+    "peakSpeed": 13.869,
+    "dir": [
+     0.604,
+     -0.296,
+     0.74
+    ],
+    "tipAtImpact": [
+     -0.187,
+     1.724,
+     0.25
+    ]
+   }
+  ]
+ },
+ "ff_strike_r2": {
+  "id": "ff_strike_r2",
+  "file": "AS_LongStrike_Right_02",
+  "cat": "COMBATE",
+  "sub": "freeflow_golpe",
+  "pack": "freeflow",
+  "n": 65,
+  "dt": 0.035945,
+  "dur": 2.3,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 71,
+  "srcFps": 30.43,
+  "srcKeys": 1432,
+  "srcTracks": 68,
+  "rmDist": 4.949,
+  "rmEnd": [
+   -4.949,
+   0.0,
+   0.0
+  ],
+  "rmYaw": -90.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.252,
+    "impact": 0.288,
+    "end": 0.324,
+    "recovery": 1.006,
+    "peakSpeed": 10.437,
+    "dir": [
+     0.229,
+     0.654,
+     0.721
+    ],
+    "tipAtImpact": [
+     -0.263,
+     1.366,
+     0.287
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.647,
+    "impact": 0.719,
+    "end": 0.827,
+    "recovery": 1.006,
+    "peakSpeed": 21.009,
+    "dir": [
+     -0.923,
+     -0.324,
+     -0.206
+    ],
+    "tipAtImpact": [
+     0.415,
+     1.126,
+     -0.454
+    ]
+   }
+  ]
+ },
+ "ff_strike_b1": {
+  "id": "ff_strike_b1",
+  "file": "AS_LongStrike_Back_01",
+  "cat": "COMBATE",
+  "sub": "freeflow_golpe",
+  "pack": "freeflow",
+  "n": 71,
+  "dt": 0.03572,
+  "dur": 2.5,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 77,
+  "srcFps": 30.39,
+  "srcKeys": 4173,
+  "srcTracks": 68,
+  "rmDist": 4.949,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -4.949
+  ],
+  "rmYaw": 53.6,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.179,
+    "end": 0.572,
+    "recovery": 1.536,
+    "peakSpeed": 12.164,
+    "dir": [
+     -0.401,
+     -0.204,
+     -0.893
+    ],
+    "tipAtImpact": [
+     -0.233,
+     0.654,
+     0.633
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.857,
+    "impact": 0.964,
+    "end": 1.107,
+    "recovery": 1.536,
+    "peakSpeed": 11.552,
+    "dir": [
+     -0.047,
+     -0.745,
+     0.665
+    ],
+    "tipAtImpact": [
+     0.607,
+     1.628,
+     -0.238
+    ]
+   }
+  ]
+ },
+ "ff_wall_l": {
+  "id": "ff_wall_l",
+  "file": "AS_WallStrike_Left_01",
+  "cat": "COMBATE",
+  "sub": "freeflow_especial",
+  "pack": "freeflow",
+  "n": 64,
+  "dt": 0.035457,
+  "dur": 2.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 69,
+  "srcFps": 30.44,
+  "srcKeys": 3955,
+  "srcTracks": 68,
+  "rmDist": 5.144,
+  "rmEnd": [
+   -1.405,
+   0.0,
+   4.948
+  ],
+  "rmYaw": 89.6,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.177,
+    "end": 0.284,
+    "recovery": 0.319,
+    "peakSpeed": 9.009,
+    "dir": [
+     0.286,
+     0.957,
+     0.05
+    ],
+    "tipAtImpact": [
+     -0.337,
+     0.752,
+     0.545
+    ]
+   },
+   {
+    "windup": 0.425,
+    "start": 0.496,
+    "impact": 0.532,
+    "end": 0.638,
+    "recovery": 1.347,
+    "peakSpeed": 7.309,
+    "dir": [
+     -0.985,
+     0.171,
+     -0.02
+    ],
+    "tipAtImpact": [
+     -0.241,
+     1.669,
+     0.743
+    ]
+   },
+   {
+    "windup": 0.425,
+    "start": 0.957,
+    "impact": 1.028,
+    "end": 1.276,
+    "recovery": 1.347,
+    "peakSpeed": 11.334,
+    "dir": [
+     0.987,
+     0.011,
+     -0.158
+    ],
+    "tipAtImpact": [
+     -0.237,
+     1.67,
+     -0.549
+    ]
+   }
+  ]
+ },
+ "ff_wall_r": {
+  "id": "ff_wall_r",
+  "file": "AS_WallStrike_Right_01",
+  "cat": "COMBATE",
+  "sub": "freeflow_especial",
+  "pack": "freeflow",
+  "n": 64,
+  "dt": 0.035457,
+  "dur": 2.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 69,
+  "srcFps": 30.44,
+  "srcKeys": 4314,
+  "srcTracks": 68,
+  "rmDist": 5.144,
+  "rmEnd": [
+   1.405,
+   0.0,
+   4.948
+  ],
+  "rmYaw": -89.6,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.177,
+    "end": 0.284,
+    "recovery": 0.355,
+    "peakSpeed": 10.663,
+    "dir": [
+     -0.188,
+     0.961,
+     -0.205
+    ],
+    "tipAtImpact": [
+     -0.463,
+     0.975,
+     0.64
+    ]
+   },
+   {
+    "windup": 0.993,
+    "start": 1.064,
+    "impact": 1.135,
+    "end": 1.383,
+    "recovery": 1.454,
+    "peakSpeed": 11.974,
+    "dir": [
+     0.47,
+     -0.879,
+     -0.079
+    ],
+    "tipAtImpact": [
+     0.027,
+     2.051,
+     0.507
+    ]
+   }
+  ]
+ },
+ "ff_guard_punch": {
+  "id": "ff_guard_punch",
+  "file": "AS_GuardPunch",
+  "cat": "COMBATE",
+  "sub": "quebra_guarda_marcial",
+  "pack": "freeflow",
+  "n": 26,
+  "dt": 0.036046,
+  "dur": 0.901,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 29,
+  "srcFps": 31.07,
+  "srcKeys": 1446,
+  "srcTracks": 68,
+  "rmDist": 0.459,
+  "rmEnd": [
+   0.0,
+   0.0,
+   0.459
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.108,
+    "start": 0.433,
+    "impact": 0.505,
+    "end": 0.577,
+    "recovery": 0.757,
+    "peakSpeed": 17.759,
+    "dir": [
+     0.368,
+     -0.123,
+     0.922
+    ],
+    "tipAtImpact": [
+     -0.778,
+     1.331,
+     0.329
+    ]
+   }
+  ]
+ },
+ "ff_lunge": {
+  "id": "ff_lunge",
+  "file": "AS_Lunge",
+  "cat": "COMBATE",
+  "sub": "investida_brutal",
+  "pack": "freeflow",
+  "n": 30,
+  "dt": 0.035667,
+  "dur": 1.034,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 33,
+  "srcFps": 30.94,
+  "srcKeys": 2223,
+  "srcTracks": 68,
+  "rmDist": 7.233,
+  "rmEnd": [
+   0.0,
+   0.0,
+   7.233
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.107,
+    "end": 0.25,
+    "recovery": 0.713,
+    "peakSpeed": 5.783,
+    "dir": [
+     -0.407,
+     0.179,
+     0.896
+    ],
+    "tipAtImpact": [
+     -0.41,
+     0.704,
+     0.475
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.392,
+    "impact": 0.535,
+    "end": 0.642,
+    "recovery": 0.713,
+    "peakSpeed": 6.336,
+    "dir": [
+     -0.063,
+     -0.451,
+     -0.89
+    ],
+    "tipAtImpact": [
+     -0.56,
+     0.308,
+     0.697
+    ]
+   },
+   {
+    "windup": 0.785,
+    "start": 0.927,
+    "impact": 0.963,
+    "end": 1.034,
+    "recovery": 1.034,
+    "peakSpeed": 4.622,
+    "dir": [
+     0.017,
+     0.998,
+     0.068
+    ],
+    "tipAtImpact": [
+     -0.34,
+     0.442,
+     -0.0
+    ]
+   }
+  ]
+ },
+ "ff_counter_f": {
+  "id": "ff_counter_f",
+  "file": "AS_CounterFront_A",
+  "cat": "DEFESA",
+  "sub": "contra_marcial",
+  "pack": "freeflow",
+  "n": 44,
+  "dt": 0.035878,
+  "dur": 1.543,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 39,
+  "srcFps": 24.63,
+  "srcKeys": 2096,
+  "srcTracks": 68,
+  "pair": "ff_counter_t",
+  "swings": [
+   {
+    "windup": 0.323,
+    "start": 0.323,
+    "impact": 0.359,
+    "end": 0.431,
+    "recovery": 0.466,
+    "peakSpeed": 12.451,
+    "dir": [
+     -0.017,
+     -0.231,
+     0.973
+    ],
+    "tipAtImpact": [
+     -0.154,
+     1.286,
+     -0.286
+    ]
+   },
+   {
+    "windup": 0.538,
+    "start": 0.753,
+    "impact": 0.825,
+    "end": 0.933,
+    "recovery": 0.969,
+    "peakSpeed": 11.078,
+    "dir": [
+     -0.005,
+     0.989,
+     0.145
+    ],
+    "tipAtImpact": [
+     -0.122,
+     0.966,
+     0.497
+    ]
+   }
+  ]
+ },
+ "ff_counter_t": {
+  "id": "ff_counter_t",
+  "file": "AS_CounterFront_B",
+  "cat": "DEFESA",
+  "sub": "contra_marcial_alvo",
+  "pack": "freeflow",
+  "n": 48,
+  "dt": 0.035482,
+  "dur": 1.668,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 42,
+  "srcFps": 24.59,
+  "srcKeys": 2658,
+  "srcTracks": 68,
+  "pairOf": "ff_counter_f",
+  "rmDist": 3.071,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -3.071
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.071,
+    "impact": 0.142,
+    "end": 0.248,
+    "recovery": 0.284,
+    "peakSpeed": 10.679,
+    "dir": [
+     0.076,
+     0.225,
+     0.971
+    ],
+    "tipAtImpact": [
+     -0.538,
+     1.345,
+     -0.136
+    ]
+   },
+   {
+    "windup": 0.71,
+    "start": 0.816,
+    "impact": 0.887,
+    "end": 0.993,
+    "recovery": 1.064,
+    "peakSpeed": 8.241,
+    "dir": [
+     0.076,
+     -0.1,
+     -0.992
+    ],
+    "tipAtImpact": [
+     -0.456,
+     1.219,
+     0.33
+    ]
+   },
+   {
+    "windup": 1.135,
+    "start": 1.135,
+    "impact": 1.171,
+    "end": 1.242,
+    "recovery": 1.277,
+    "peakSpeed": 8.275,
+    "dir": [
+     -0.117,
+     -0.825,
+     -0.552
+    ],
+    "tipAtImpact": [
+     -0.18,
+     0.985,
+     0.459
+    ]
+   }
+  ]
+ },
+ "ff_finisher_a": {
+  "id": "ff_finisher_a",
+  "file": "AS_Finisher_01_A",
+  "cat": "CINEMATICA",
+  "sub": "execucao_marcial",
+  "pack": "freeflow",
+  "n": 130,
+  "dt": 0.035661,
+  "dur": 4.6,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 140,
+  "srcFps": 30.22,
+  "srcKeys": 8344,
+  "srcTracks": 68,
+  "pair": "ff_finisher_b",
+  "rmDist": 1.202,
+  "rmEnd": [
+   -0.099,
+   0.0,
+   1.198
+  ],
+  "rmYaw": -90.2,
+  "swings": [
+   {
+    "windup": 0.178,
+    "start": 0.214,
+    "impact": 0.25,
+    "end": 0.392,
+    "recovery": 0.428,
+    "peakSpeed": 16.054,
+    "dir": [
+     0.772,
+     -0.449,
+     0.449
+    ],
+    "tipAtImpact": [
+     -0.274,
+     1.224,
+     0.43
+    ]
+   },
+   {
+    "windup": 2.568,
+    "start": 2.639,
+    "impact": 2.675,
+    "end": 2.746,
+    "recovery": 2.782,
+    "peakSpeed": 11.831,
+    "dir": [
+     -0.183,
+     -0.954,
+     -0.237
+    ],
+    "tipAtImpact": [
+     0.013,
+     1.444,
+     0.16
+    ]
+   }
+  ]
+ },
+ "ff_finisher_b": {
+  "id": "ff_finisher_b",
+  "file": "AS_Finisher_01_B",
+  "cat": "CINEMATICA",
+  "sub": "execucao_marcial_alvo",
+  "pack": "freeflow",
+  "n": 130,
+  "dt": 0.035661,
+  "dur": 4.6,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 140,
+  "srcFps": 30.22,
+  "srcKeys": 8660,
+  "srcTracks": 68,
+  "pairOf": "ff_finisher_a",
+  "swings": [
+   {
+    "windup": 0.713,
+    "start": 0.963,
+    "impact": 1.034,
+    "end": 1.105,
+    "recovery": 1.177,
+    "peakSpeed": 6.683,
+    "dir": [
+     0.112,
+     -0.868,
+     -0.484
+    ],
+    "tipAtImpact": [
+     -0.33,
+     0.524,
+     -0.808
+    ]
+   },
+   {
+    "windup": 2.425,
+    "start": 2.603,
+    "impact": 2.746,
+    "end": 2.853,
+    "recovery": 2.924,
+    "peakSpeed": 13.775,
+    "dir": [
+     0.22,
+     -0.976,
+     0.005
+    ],
+    "tipAtImpact": [
+     0.163,
+     1.245,
+     -0.777
+    ]
+   }
+  ]
+ },
+ "ff_takedown_a": {
+  "id": "ff_takedown_a",
+  "file": "AS_GroundTakedownPunch",
+  "cat": "CINEMATICA",
+  "sub": "execucao_chao",
+  "pack": "freeflow",
+  "n": 66,
+  "dt": 0.035905,
+  "dur": 2.334,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 72,
+  "srcFps": 30.42,
+  "srcKeys": 4230,
+  "srcTracks": 68,
+  "pair": "ff_takedown_b",
+  "rmDist": 0.551,
+  "rmEnd": [
+   0.551,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 179.8,
+  "swings": [
+   {
+    "windup": 0.072,
+    "start": 0.108,
+    "impact": 0.144,
+    "end": 0.215,
+    "recovery": 0.79,
+    "peakSpeed": 8.407,
+    "dir": [
+     0.189,
+     0.982,
+     0.003
+    ],
+    "tipAtImpact": [
+     -0.297,
+     0.878,
+     -0.037
+    ]
+   },
+   {
+    "windup": 0.072,
+    "start": 0.574,
+    "impact": 0.646,
+    "end": 0.754,
+    "recovery": 0.79,
+    "peakSpeed": 15.081,
+    "dir": [
+     0.601,
+     -0.731,
+     -0.323
+    ],
+    "tipAtImpact": [
+     -0.814,
+     1.182,
+     -0.343
+    ]
+   }
+  ]
+ },
+ "ff_takedown_b": {
+  "id": "ff_takedown_b",
+  "file": "AS_GroundTakedownPunchReaction",
+  "cat": "CINEMATICA",
+  "sub": "execucao_chao_alvo",
+  "pack": "freeflow",
+  "n": 47,
+  "dt": 0.035521,
+  "dur": 1.634,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 51,
+  "srcFps": 30.6,
+  "srcKeys": 3208,
+  "srcTracks": 68,
+  "pairOf": "ff_takedown_a",
+  "rmDist": 0.332,
+  "rmEnd": [
+   -0.246,
+   0.0,
+   -0.223
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.142,
+    "impact": 0.213,
+    "end": 0.32,
+    "recovery": 0.426,
+    "peakSpeed": 4.211,
+    "dir": [
+     -0.731,
+     0.523,
+     0.438
+    ],
+    "tipAtImpact": [
+     -0.317,
+     0.404,
+     -0.482
+    ]
+   },
+   {
+    "windup": 0.781,
+    "start": 1.03,
+    "impact": 1.243,
+    "end": 1.385,
+    "recovery": 1.456,
+    "peakSpeed": 3.911,
+    "dir": [
+     0.36,
+     -0.498,
+     -0.789
+    ],
+    "tipAtImpact": [
+     -0.368,
+     0.011,
+     -0.785
+    ]
+   }
+  ]
+ },
+ "ff_takedown_ja": {
+  "id": "ff_takedown_ja",
+  "file": "AS_GroundTakedownJump",
+  "cat": "CINEMATICA",
+  "sub": "execucao_chao",
+  "pack": "freeflow",
+  "n": 46,
+  "dt": 0.03557,
+  "dur": 1.601,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 50,
+  "srcFps": 30.61,
+  "srcKeys": 3168,
+  "srcTracks": 68,
+  "pair": "ff_takedown_jb",
+  "rmDist": 4.948,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.948
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.249,
+    "impact": 0.534,
+    "end": 0.64,
+    "recovery": 0.676,
+    "peakSpeed": 12.779,
+    "dir": [
+     0.232,
+     0.961,
+     -0.151
+    ],
+    "tipAtImpact": [
+     0.315,
+     2.684,
+     0.289
+    ]
+   },
+   {
+    "windup": 0.96,
+    "start": 1.067,
+    "impact": 1.174,
+    "end": 1.281,
+    "recovery": 1.387,
+    "peakSpeed": 15.456,
+    "dir": [
+     -0.072,
+     -0.972,
+     0.225
+    ],
+    "tipAtImpact": [
+     -0.516,
+     2.046,
+     -0.108
+    ]
+   }
+  ]
+ },
+ "ff_takedown_jb": {
+  "id": "ff_takedown_jb",
+  "file": "AS_GroundTakedownJumpReaction",
+  "cat": "CINEMATICA",
+  "sub": "execucao_chao_alvo",
+  "pack": "freeflow",
+  "n": 26,
+  "dt": 0.036046,
+  "dur": 0.901,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 29,
+  "srcFps": 31.07,
+  "srcKeys": 1807,
+  "srcTracks": 68,
+  "pairOf": "ff_takedown_ja",
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.144,
+    "recovery": 0.216,
+    "peakSpeed": 8.049,
+    "dir": [
+     -0.966,
+     -0.245,
+     0.081
+    ],
+    "tipAtImpact": [
+     -0.226,
+     0.478,
+     -0.053
+    ]
+   }
+  ]
+ },
+ "sp_idle": {
+  "id": "sp_idle",
+  "file": "AS_Idle_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_idle",
+  "pack": "spear",
+  "n": 141,
+  "dt": 0.07131,
+  "dur": 9.983,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 601,
+  "srcFps": 60.1,
+  "srcKeys": 47996,
+  "srcTracks": 165
+ },
+ "sp_idle_combat": {
+  "id": "sp_idle_combat",
+  "file": "AS_Idle_Combat_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_idle_combate",
+  "pack": "spear",
+  "n": 141,
+  "dt": 0.07131,
+  "dur": 9.983,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 601,
+  "srcFps": 60.1,
+  "srcKeys": 37539,
+  "srcTracks": 165
+ },
+ "sp_draw": {
+  "id": "sp_draw",
+  "file": "AS_Idle_to_Idle_Combat_Seq",
+  "cat": "CINEMATICA",
+  "sub": "sacar_lanca",
+  "pack": "spear",
+  "n": 31,
+  "dt": 0.035564,
+  "dur": 1.067,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 66,
+  "srcFps": 60.92,
+  "srcKeys": 6332,
+  "srcTracks": 165
+ },
+ "sp_sheathe": {
+  "id": "sp_sheathe",
+  "file": "AS_Idle_Combat_to_Idle_Seq",
+  "cat": "CINEMATICA",
+  "sub": "guardar_lanca",
+  "pack": "spear",
+  "n": 31,
+  "dt": 0.035564,
+  "dur": 1.067,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 66,
+  "srcFps": 60.92,
+  "srcKeys": 6608,
+  "srcTracks": 165
+ },
+ "sp_walk_f": {
+  "id": "sp_walk_f",
+  "file": "AS_Walk_Combat_F_0_Loop_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_walk",
+  "pack": "spear",
+  "n": 30,
+  "dt": 0.035641,
+  "dur": 1.034,
+  "loop": true,
+  "rm": true,
+  "srcFrames": 64,
+  "srcFps": 60.95,
+  "srcKeys": 5828,
+  "srcTracks": 165,
+  "speed": 1.7,
+  "rmDist": 1.713,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.713
+  ],
+  "rmYaw": 0.0
+ },
+ "sp_walk_b": {
+  "id": "sp_walk_b",
+  "file": "AS_Walk_Combat_B_180_Loop_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_walk",
+  "pack": "spear",
+  "n": 30,
+  "dt": 0.035641,
+  "dur": 1.034,
+  "loop": true,
+  "rm": true,
+  "srcFrames": 64,
+  "srcFps": 60.95,
+  "srcKeys": 6440,
+  "srcTracks": 165,
+  "speed": 1.6,
+  "rmDist": 1.703,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -1.703
+  ],
+  "rmYaw": 0.0
+ },
+ "sp_walk_l": {
+  "id": "sp_walk_l",
+  "file": "AS_Walk_Combat_F_L_90_Loop_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_walk",
+  "pack": "spear",
+  "n": 30,
+  "dt": 0.035641,
+  "dur": 1.034,
+  "loop": true,
+  "rm": true,
+  "srcFrames": 64,
+  "srcFps": 60.95,
+  "srcKeys": 5805,
+  "srcTracks": 165,
+  "speed": 1.7,
+  "rmDist": 1.713,
+  "rmEnd": [
+   1.713,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0
+ },
+ "sp_walk_r": {
+  "id": "sp_walk_r",
+  "file": "AS_Walk_Combat_F_R_90_Loop_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_walk",
+  "pack": "spear",
+  "n": 30,
+  "dt": 0.035641,
+  "dur": 1.034,
+  "loop": true,
+  "rm": true,
+  "srcFrames": 64,
+  "srcFps": 60.95,
+  "srcKeys": 5817,
+  "srcTracks": 165,
+  "speed": 1.7,
+  "rmDist": 1.713,
+  "rmEnd": [
+   -1.713,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0
+ },
+ "sp_run": {
+  "id": "sp_run",
+  "file": "AS_Run_Combat_F_0_Loop_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_run",
+  "pack": "spear",
+  "n": 19,
+  "dt": 0.036134,
+  "dur": 0.65,
+  "loop": true,
+  "rm": true,
+  "srcFrames": 41,
+  "srcFps": 61.5,
+  "srcKeys": 3895,
+  "srcTracks": 165,
+  "speed": 4.6,
+  "rmDist": 2.793,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.793
+  ],
+  "rmYaw": 0.0
+ },
+ "sp_sprint": {
+  "id": "sp_sprint",
+  "file": "AS_Run_Combat_Fast_Loop_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_sprint",
+  "pack": "spear",
+  "n": 14,
+  "dt": 0.03466,
+  "dur": 0.451,
+  "loop": true,
+  "rm": true,
+  "srcFrames": 29,
+  "srcFps": 62.14,
+  "srcKeys": 2601,
+  "srcTracks": 165,
+  "speed": 7.5,
+  "rmDist": 3.414,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.414
+  ],
+  "rmYaw": 0.0
+ },
+ "sp_atk1_1": {
+  "id": "sp_atk1_1",
+  "file": "AS_Combo_Attack_01_01_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 52,
+  "dt": 0.035624,
+  "dur": 1.817,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 111,
+  "srcFps": 60.55,
+  "srcKeys": 9658,
+  "srcTracks": 165,
+  "combo": 11,
+  "step": 1,
+  "rmDist": 1.105,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.105
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.107,
+    "end": 0.356,
+    "recovery": 0.392,
+    "peakSpeed": 29.279,
+    "dir": [
+     -0.351,
+     0.149,
+     -0.925
+    ],
+    "tipAtImpact": [
+     -1.162,
+     0.345,
+     0.284
+    ]
+   }
+  ]
+ },
+ "sp_atk1_2": {
+  "id": "sp_atk1_2",
+  "file": "AS_Combo_Attack_01_02_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 57,
+  "dt": 0.035419,
+  "dur": 1.983,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 121,
+  "srcFps": 60.5,
+  "srcKeys": 10632,
+  "srcTracks": 165,
+  "combo": 11,
+  "step": 2,
+  "rmDist": 2.928,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.928
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.142,
+    "end": 0.248,
+    "recovery": 0.283,
+    "peakSpeed": 25.573,
+    "dir": [
+     0.958,
+     -0.162,
+     -0.238
+    ],
+    "tipAtImpact": [
+     0.029,
+     0.881,
+     1.036
+    ]
+   }
+  ]
+ },
+ "sp_atk1_3": {
+  "id": "sp_atk1_3",
+  "file": "AS_Combo_Attack_01_03_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 78,
+  "dt": 0.035499,
+  "dur": 2.733,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 166,
+  "srcFps": 60.36,
+  "srcKeys": 13720,
+  "srcTracks": 165,
+  "combo": 11,
+  "step": 3,
+  "rmDist": 5.729,
+  "rmEnd": [
+   0.0,
+   0.0,
+   5.729
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.035,
+    "start": 0.284,
+    "impact": 0.745,
+    "end": 0.852,
+    "recovery": 0.958,
+    "peakSpeed": 38.789,
+    "dir": [
+     -0.965,
+     -0.206,
+     -0.162
+    ],
+    "tipAtImpact": [
+     -0.295,
+     0.779,
+     1.336
+    ]
+   }
+  ]
+ },
+ "sp_atk1_4": {
+  "id": "sp_atk1_4",
+  "file": "AS_Combo_Attack_01_04_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 82,
+  "dt": 0.035804,
+  "dur": 2.9,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 176,
+  "srcFps": 60.34,
+  "srcKeys": 14975,
+  "srcTracks": 165,
+  "combo": 11,
+  "step": 4,
+  "rmDist": 4.059,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.059
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.465,
+    "impact": 0.465,
+    "end": 0.537,
+    "recovery": 0.716,
+    "peakSpeed": 15.989,
+    "dir": [
+     0.381,
+     0.104,
+     -0.919
+    ],
+    "tipAtImpact": [
+     -0.117,
+     0.523,
+     0.1
+    ]
+   },
+   {
+    "windup": 0.859,
+    "start": 0.895,
+    "impact": 0.931,
+    "end": 1.003,
+    "recovery": 1.003,
+    "peakSpeed": 34.001,
+    "dir": [
+     0.025,
+     -0.856,
+     0.517
+    ],
+    "tipAtImpact": [
+     0.437,
+     2.715,
+     0.649
+    ]
+   }
+  ]
+ },
+ "sp_atk2_1": {
+  "id": "sp_atk2_1",
+  "file": "AS_Combo_Attack_02_01_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 71,
+  "dt": 0.035954,
+  "dur": 2.517,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 153,
+  "srcFps": 60.39,
+  "srcKeys": 13018,
+  "srcTracks": 165,
+  "combo": 12,
+  "step": 1,
+  "rmDist": 2.15,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.15
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.18,
+    "start": 0.216,
+    "impact": 0.252,
+    "end": 0.324,
+    "recovery": 0.36,
+    "peakSpeed": 24.782,
+    "dir": [
+     0.777,
+     0.132,
+     -0.616
+    ],
+    "tipAtImpact": [
+     0.131,
+     -0.228,
+     1.094
+    ]
+   },
+   {
+    "windup": 1.079,
+    "start": 1.079,
+    "impact": 1.151,
+    "end": 1.258,
+    "recovery": 1.294,
+    "peakSpeed": 38.581,
+    "dir": [
+     -0.166,
+     0.031,
+     0.986
+    ],
+    "tipAtImpact": [
+     -0.082,
+     0.444,
+     -0.656
+    ]
+   }
+  ]
+ },
+ "sp_atk2_2": {
+  "id": "sp_atk2_2",
+  "file": "AS_Combo_Attack_02_02_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 61,
+  "dt": 0.035835,
+  "dur": 2.15,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 131,
+  "srcFps": 60.46,
+  "srcKeys": 11677,
+  "srcTracks": 165,
+  "combo": 12,
+  "step": 2,
+  "rmDist": 2.48,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.48
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.215,
+    "end": 0.287,
+    "recovery": 0.323,
+    "peakSpeed": 29.909,
+    "dir": [
+     -0.349,
+     0.255,
+     -0.902
+    ],
+    "tipAtImpact": [
+     0.97,
+     0.671,
+     0.904
+    ]
+   }
+  ]
+ },
+ "sp_atk2_3": {
+  "id": "sp_atk2_3",
+  "file": "AS_Combo_Attack_02_03_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 57,
+  "dt": 0.035419,
+  "dur": 1.983,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 121,
+  "srcFps": 60.5,
+  "srcKeys": 10528,
+  "srcTracks": 165,
+  "combo": 12,
+  "step": 3,
+  "rmDist": 2.036,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.036
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.142,
+    "start": 0.283,
+    "impact": 0.354,
+    "end": 0.425,
+    "recovery": 0.46,
+    "peakSpeed": 26.539,
+    "dir": [
+     0.548,
+     -0.106,
+     0.83
+    ],
+    "tipAtImpact": [
+     -0.904,
+     -0.164,
+     0.4
+    ]
+   }
+  ]
+ },
+ "sp_atk2_4": {
+  "id": "sp_atk2_4",
+  "file": "AS_Combo_Attack_02_04_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 82,
+  "dt": 0.035804,
+  "dur": 2.9,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 176,
+  "srcFps": 60.34,
+  "srcKeys": 16971,
+  "srcTracks": 165,
+  "combo": 12,
+  "step": 4,
+  "rmDist": 2.889,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.889
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.072,
+    "end": 0.43,
+    "recovery": 0.465,
+    "peakSpeed": 18.368,
+    "dir": [
+     0.331,
+     0.067,
+     -0.941
+    ],
+    "tipAtImpact": [
+     1.008,
+     -0.142,
+     0.768
+    ]
+   },
+   {
+    "windup": 0.573,
+    "start": 0.609,
+    "impact": 0.644,
+    "end": 0.752,
+    "recovery": 0.788,
+    "peakSpeed": 22.475,
+    "dir": [
+     -0.251,
+     -0.27,
+     -0.929
+    ],
+    "tipAtImpact": [
+     0.897,
+     1.286,
+     0.47
+    ]
+   },
+   {
+    "windup": 1.361,
+    "start": 1.396,
+    "impact": 1.432,
+    "end": 1.54,
+    "recovery": 1.611,
+    "peakSpeed": 18.868,
+    "dir": [
+     0.845,
+     -0.407,
+     0.347
+    ],
+    "tipAtImpact": [
+     0.095,
+     1.048,
+     -0.924
+    ]
+   }
+  ]
+ },
+ "sp_atk3_1": {
+  "id": "sp_atk3_1",
+  "file": "AS_Combo_Attack_03_01_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 75,
+  "dt": 0.035812,
+  "dur": 2.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 161,
+  "srcFps": 60.38,
+  "srcKeys": 13336,
+  "srcTracks": 165,
+  "combo": 13,
+  "step": 1,
+  "rmDist": 2.717,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.717
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.107,
+    "recovery": 0.716,
+    "peakSpeed": 15.775,
+    "dir": [
+     -0.074,
+     0.155,
+     -0.985
+    ],
+    "tipAtImpact": [
+     0.891,
+     0.725,
+     0.207
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.322,
+    "impact": 0.43,
+    "end": 0.537,
+    "recovery": 0.716,
+    "peakSpeed": 27.679,
+    "dir": [
+     0.522,
+     0.032,
+     -0.852
+    ],
+    "tipAtImpact": [
+     0.785,
+     1.29,
+     0.642
+    ]
+   }
+  ]
+ },
+ "sp_atk3_2": {
+  "id": "sp_atk3_2",
+  "file": "AS_Combo_Attack_03_02_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 71,
+  "dt": 0.035478,
+  "dur": 2.483,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 151,
+  "srcFps": 60.4,
+  "srcKeys": 13971,
+  "srcTracks": 165,
+  "combo": 13,
+  "step": 2,
+  "rmDist": 2.297,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.297
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.213,
+    "impact": 0.284,
+    "end": 0.851,
+    "recovery": 0.922,
+    "peakSpeed": 20.025,
+    "dir": [
+     0.591,
+     -0.131,
+     0.796
+    ],
+    "tipAtImpact": [
+     0.84,
+     0.904,
+     -0.59
+    ]
+   }
+  ]
+ },
+ "sp_atk3_3": {
+  "id": "sp_atk3_3",
+  "file": "AS_Combo_Attack_03_03_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 71,
+  "dt": 0.035478,
+  "dur": 2.483,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 151,
+  "srcFps": 60.4,
+  "srcKeys": 12219,
+  "srcTracks": 165,
+  "combo": 13,
+  "step": 3,
+  "rmDist": 3.269,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.269
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.284,
+    "impact": 0.497,
+    "end": 0.781,
+    "recovery": 1.526,
+    "peakSpeed": 17.58,
+    "dir": [
+     -0.002,
+     0.728,
+     0.686
+    ],
+    "tipAtImpact": [
+     -0.037,
+     0.808,
+     0.462
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 1.1,
+    "impact": 1.171,
+    "end": 1.277,
+    "recovery": 1.526,
+    "peakSpeed": 10.207,
+    "dir": [
+     -0.034,
+     0.236,
+     0.971
+    ],
+    "tipAtImpact": [
+     0.082,
+     0.67,
+     0.252
+    ]
+   }
+  ]
+ },
+ "sp_atk3_4": {
+  "id": "sp_atk3_4",
+  "file": "AS_Combo_Attack_03_04_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 68,
+  "dt": 0.035823,
+  "dur": 2.4,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 146,
+  "srcFps": 60.41,
+  "srcKeys": 14296,
+  "srcTracks": 165,
+  "combo": 13,
+  "step": 4,
+  "rmDist": 1.172,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.172
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.107,
+    "impact": 0.287,
+    "end": 0.358,
+    "recovery": 0.394,
+    "peakSpeed": 24.215,
+    "dir": [
+     0.0,
+     -0.847,
+     0.531
+    ],
+    "tipAtImpact": [
+     0.364,
+     1.673,
+     0.458
+    ]
+   },
+   {
+    "windup": 0.967,
+    "start": 1.397,
+    "impact": 1.433,
+    "end": 1.54,
+    "recovery": 2.006,
+    "peakSpeed": 13.887,
+    "dir": [
+     -0.653,
+     -0.27,
+     0.707
+    ],
+    "tipAtImpact": [
+     0.859,
+     1.081,
+     0.448
+    ]
+   }
+  ]
+ },
+ "sp_atk4_1": {
+  "id": "sp_atk4_1",
+  "file": "AS_Combo_Attack_04_01_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 57,
+  "dt": 0.035419,
+  "dur": 1.983,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 121,
+  "srcFps": 60.5,
+  "srcKeys": 11356,
+  "srcTracks": 165,
+  "combo": 14,
+  "step": 1,
+  "rmDist": 1.897,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.897
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.283,
+    "end": 0.354,
+    "recovery": 0.425,
+    "peakSpeed": 24.013,
+    "dir": [
+     -0.261,
+     -0.448,
+     0.855
+    ],
+    "tipAtImpact": [
+     0.731,
+     0.94,
+     0.266
+    ]
+   }
+  ]
+ },
+ "sp_atk4_2": {
+  "id": "sp_atk4_2",
+  "file": "AS_Combo_Attack_04_02_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 68,
+  "dt": 0.035823,
+  "dur": 2.4,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 146,
+  "srcFps": 60.41,
+  "srcKeys": 12152,
+  "srcTracks": 165,
+  "combo": 14,
+  "step": 2,
+  "rmDist": 1.765,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.765
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.215,
+    "impact": 0.322,
+    "end": 0.394,
+    "recovery": 0.43,
+    "peakSpeed": 23.533,
+    "dir": [
+     -0.426,
+     0.269,
+     -0.864
+    ],
+    "tipAtImpact": [
+     0.705,
+     0.753,
+     -0.388
+    ]
+   }
+  ]
+ },
+ "sp_atk4_3": {
+  "id": "sp_atk4_3",
+  "file": "AS_Combo_Attack_04_03_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 65,
+  "dt": 0.035939,
+  "dur": 2.3,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 140,
+  "srcFps": 60.43,
+  "srcKeys": 13379,
+  "srcTracks": 165,
+  "combo": 14,
+  "step": 3,
+  "rmDist": 1.932,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.932
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.072,
+    "impact": 0.144,
+    "end": 0.252,
+    "recovery": 1.474,
+    "peakSpeed": 18.736,
+    "dir": [
+     0.783,
+     -0.287,
+     0.552
+    ],
+    "tipAtImpact": [
+     -0.514,
+     1.179,
+     0.772
+    ]
+   }
+  ]
+ },
+ "sp_atk4_4": {
+  "id": "sp_atk4_4",
+  "file": "AS_Combo_Attack_04_04_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 80,
+  "dt": 0.035655,
+  "dur": 2.817,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 171,
+  "srcFps": 60.35,
+  "srcKeys": 15329,
+  "srcTracks": 165,
+  "combo": 14,
+  "step": 4,
+  "rmDist": 4.051,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.051
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.178,
+    "impact": 0.214,
+    "end": 0.285,
+    "recovery": 0.677,
+    "peakSpeed": 17.302,
+    "dir": [
+     -0.387,
+     0.756,
+     -0.528
+    ],
+    "tipAtImpact": [
+     0.756,
+     1.31,
+     -0.262
+    ]
+   },
+   {
+    "windup": 0.036,
+    "start": 0.464,
+    "impact": 0.499,
+    "end": 0.535,
+    "recovery": 0.677,
+    "peakSpeed": 16.858,
+    "dir": [
+     0.423,
+     -0.75,
+     -0.508
+    ],
+    "tipAtImpact": [
+     -0.178,
+     0.616,
+     0.719
+    ]
+   },
+   {
+    "windup": 0.749,
+    "start": 0.891,
+    "impact": 1.034,
+    "end": 1.141,
+    "recovery": 1.141,
+    "peakSpeed": 30.44,
+    "dir": [
+     -0.236,
+     0.941,
+     0.242
+    ],
+    "tipAtImpact": [
+     0.789,
+     0.736,
+     -0.117
+    ]
+   },
+   {
+    "windup": 1.569,
+    "start": 1.604,
+    "impact": 1.676,
+    "end": 1.747,
+    "recovery": 1.783,
+    "peakSpeed": 24.636,
+    "dir": [
+     -0.036,
+     -0.414,
+     -0.91
+    ],
+    "tipAtImpact": [
+     -0.137,
+     1.694,
+     -0.371
+    ]
+   }
+  ]
+ },
+ "sp_atk5_1": {
+  "id": "sp_atk5_1",
+  "file": "AS_Combo_Attack_05_01_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 64,
+  "dt": 0.035452,
+  "dur": 2.233,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 136,
+  "srcFps": 60.44,
+  "srcKeys": 11366,
+  "srcTracks": 165,
+  "combo": 15,
+  "step": 1,
+  "rmDist": 1.171,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.171
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.284,
+    "end": 0.39,
+    "recovery": 0.425,
+    "peakSpeed": 36.976,
+    "dir": [
+     0.198,
+     -0.054,
+     0.979
+    ],
+    "tipAtImpact": [
+     1.036,
+     1.739,
+     -0.702
+    ]
+   }
+  ]
+ },
+ "sp_atk5_2": {
+  "id": "sp_atk5_2",
+  "file": "AS_Combo_Attack_05_02_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 78,
+  "dt": 0.035499,
+  "dur": 2.733,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 166,
+  "srcFps": 60.36,
+  "srcKeys": 15246,
+  "srcTracks": 165,
+  "combo": 15,
+  "step": 2,
+  "rmDist": 2.887,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.887
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.142,
+    "end": 0.248,
+    "recovery": 0.639,
+    "peakSpeed": 24.317,
+    "dir": [
+     0.62,
+     0.571,
+     -0.538
+    ],
+    "tipAtImpact": [
+     0.723,
+     0.329,
+     1.132
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.39,
+    "impact": 0.497,
+    "end": 0.603,
+    "recovery": 0.639,
+    "peakSpeed": 22.048,
+    "dir": [
+     -0.697,
+     -0.527,
+     -0.487
+    ],
+    "tipAtImpact": [
+     1.057,
+     1.009,
+     -0.403
+    ]
+   }
+  ]
+ },
+ "sp_atk5_3": {
+  "id": "sp_atk5_3",
+  "file": "AS_Combo_Attack_05_03_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 59,
+  "dt": 0.035634,
+  "dur": 2.067,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 126,
+  "srcFps": 60.48,
+  "srcKeys": 11841,
+  "srcTracks": 165,
+  "combo": 15,
+  "step": 3,
+  "rmDist": 4.11,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.11
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.107,
+    "recovery": 0.143,
+    "peakSpeed": 12.055,
+    "dir": [
+     0.9,
+     0.092,
+     -0.427
+    ],
+    "tipAtImpact": [
+     -0.761,
+     0.734,
+     -0.672
+    ]
+   },
+   {
+    "windup": 0.249,
+    "start": 0.285,
+    "impact": 0.321,
+    "end": 0.392,
+    "recovery": 0.428,
+    "peakSpeed": 17.459,
+    "dir": [
+     -0.04,
+     -0.27,
+     0.962
+    ],
+    "tipAtImpact": [
+     0.634,
+     0.522,
+     -0.358
+    ]
+   }
+  ]
+ },
+ "sp_atk5_4": {
+  "id": "sp_atk5_4",
+  "file": "AS_Combo_Attack_05_04_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_combo",
+  "pack": "spear",
+  "n": 82,
+  "dt": 0.035804,
+  "dur": 2.9,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 176,
+  "srcFps": 60.34,
+  "srcKeys": 16234,
+  "srcTracks": 165,
+  "combo": 15,
+  "step": 4,
+  "rmDist": 3.476,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.476
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.036,
+    "end": 0.143,
+    "recovery": 0.179,
+    "peakSpeed": 32.259,
+    "dir": [
+     -0.661,
+     0.699,
+     -0.274
+    ],
+    "tipAtImpact": [
+     0.509,
+     0.528,
+     1.099
+    ]
+   },
+   {
+    "windup": 0.358,
+    "start": 0.358,
+    "impact": 0.43,
+    "end": 0.465,
+    "recovery": 0.967,
+    "peakSpeed": 25.763,
+    "dir": [
+     0.297,
+     0.087,
+     -0.951
+    ],
+    "tipAtImpact": [
+     0.77,
+     2.2,
+     -0.283
+    ]
+   }
+  ]
+ },
+ "sp_air_1": {
+  "id": "sp_air_1",
+  "file": "AS_Combo_Attack_Air_01_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_aereo",
+  "pack": "spear",
+  "n": 36,
+  "dt": 0.035244,
+  "dur": 1.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 76,
+  "srcFps": 60.8,
+  "srcKeys": 6556,
+  "srcTracks": 165,
+  "combo": 18,
+  "step": 1,
+  "rmDist": 2.628,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.628
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.106,
+    "impact": 0.247,
+    "end": 0.352,
+    "recovery": 0.388,
+    "peakSpeed": 38.258,
+    "dir": [
+     0.711,
+     -0.141,
+     0.689
+    ],
+    "tipAtImpact": [
+     0.123,
+     1.063,
+     -1.337
+    ]
+   }
+  ]
+ },
+ "sp_air_2": {
+  "id": "sp_air_2",
+  "file": "AS_Combo_Attack_Air_02_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_aereo",
+  "pack": "spear",
+  "n": 36,
+  "dt": 0.035244,
+  "dur": 1.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 76,
+  "srcFps": 60.8,
+  "srcKeys": 6771,
+  "srcTracks": 165,
+  "combo": 18,
+  "step": 2,
+  "rmDist": 2.164,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.164
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.07,
+    "impact": 0.211,
+    "end": 0.317,
+    "recovery": 0.317,
+    "peakSpeed": 19.934,
+    "dir": [
+     -0.537,
+     0.197,
+     -0.82
+    ],
+    "tipAtImpact": [
+     0.621,
+     1.157,
+     -0.196
+    ]
+   }
+  ]
+ },
+ "sp_air_3": {
+  "id": "sp_air_3",
+  "file": "AS_Combo_Attack_Air_03_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_aereo",
+  "pack": "spear",
+  "n": 36,
+  "dt": 0.035244,
+  "dur": 1.234,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 76,
+  "srcFps": 60.8,
+  "srcKeys": 6500,
+  "srcTracks": 165,
+  "combo": 18,
+  "step": 3,
+  "rmDist": 2.736,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.736
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.141,
+    "end": 0.564,
+    "recovery": 0.74,
+    "peakSpeed": 17.993,
+    "dir": [
+     0.872,
+     0.068,
+     0.485
+    ],
+    "tipAtImpact": [
+     -0.217,
+     1.321,
+     -1.064
+    ]
+   },
+   {
+    "windup": 0.811,
+    "start": 0.846,
+    "impact": 0.916,
+    "end": 1.022,
+    "recovery": 1.057,
+    "peakSpeed": 13.021,
+    "dir": [
+     0.237,
+     -0.33,
+     0.914
+    ],
+    "tipAtImpact": [
+     0.924,
+     2.182,
+     -0.557
+    ]
+   }
+  ]
+ },
+ "sp_air_4": {
+  "id": "sp_air_4",
+  "file": "AS_Combo_Attack_Air_04_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_aereo",
+  "pack": "spear",
+  "n": 50,
+  "dt": 0.035377,
+  "dur": 1.733,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 106,
+  "srcFps": 60.57,
+  "srcKeys": 8953,
+  "srcTracks": 165,
+  "combo": 18,
+  "step": 4,
+  "rmDist": 3.453,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.453
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.142,
+    "start": 0.248,
+    "impact": 0.318,
+    "end": 0.46,
+    "recovery": 0.991,
+    "peakSpeed": 27.115,
+    "dir": [
+     -0.057,
+     -0.744,
+     0.666
+    ],
+    "tipAtImpact": [
+     0.569,
+     2.183,
+     0.742
+    ]
+   }
+  ]
+ },
+ "sp_run_atk1": {
+  "id": "sp_run_atk1",
+  "file": "AS_Run_Attack_01_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_corrida",
+  "pack": "spear",
+  "n": 71,
+  "dt": 0.035478,
+  "dur": 2.483,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 151,
+  "srcFps": 60.4,
+  "srcKeys": 13015,
+  "srcTracks": 165,
+  "rmDist": 6.377,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.377
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.035,
+    "start": 0.106,
+    "impact": 0.142,
+    "end": 0.213,
+    "recovery": 0.248,
+    "peakSpeed": 17.405,
+    "dir": [
+     -0.233,
+     0.876,
+     0.422
+    ],
+    "tipAtImpact": [
+     1.167,
+     1.092,
+     0.584
+    ]
+   },
+   {
+    "windup": 0.39,
+    "start": 0.426,
+    "impact": 0.461,
+    "end": 0.532,
+    "recovery": 0.532,
+    "peakSpeed": 32.3,
+    "dir": [
+     -0.022,
+     -0.69,
+     -0.723
+    ],
+    "tipAtImpact": [
+     0.44,
+     1.459,
+     1.194
+    ]
+   }
+  ]
+ },
+ "sp_run_atk2": {
+  "id": "sp_run_atk2",
+  "file": "AS_Run_Attack_02_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_corrida",
+  "pack": "spear",
+  "n": 71,
+  "dt": 0.035478,
+  "dur": 2.483,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 151,
+  "srcFps": 60.4,
+  "srcKeys": 12972,
+  "srcTracks": 165,
+  "rmDist": 4.776,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.776
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.355,
+    "end": 0.426,
+    "recovery": 0.461,
+    "peakSpeed": 19.992,
+    "dir": [
+     -0.514,
+     -0.379,
+     0.77
+    ],
+    "tipAtImpact": [
+     0.665,
+     0.839,
+     0.131
+    ]
+   }
+  ]
+ },
+ "sp_atk_up": {
+  "id": "sp_atk_up",
+  "file": "AS_Attack_Up_01_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_ascendente",
+  "pack": "spear",
+  "n": 43,
+  "dt": 0.035322,
+  "dur": 1.484,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 91,
+  "srcFps": 60.67,
+  "srcKeys": 7688,
+  "srcTracks": 165,
+  "rmDist": 3.858,
+  "rmEnd": [
+   0.0,
+   0.0,
+   3.858
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.353,
+    "end": 0.459,
+    "recovery": 0.53,
+    "peakSpeed": 22.728,
+    "dir": [
+     0.488,
+     -0.038,
+     0.872
+    ],
+    "tipAtImpact": [
+     0.474,
+     0.437,
+     -0.851
+    ]
+   }
+  ]
+ },
+ "sp_skill_2": {
+  "id": "sp_skill_2",
+  "file": "AS_Skill_02_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_especial",
+  "pack": "spear",
+  "n": 78,
+  "dt": 0.035499,
+  "dur": 2.733,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 166,
+  "srcFps": 60.36,
+  "srcKeys": 15648,
+  "srcTracks": 165,
+  "rmDist": 2.408,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.408
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.39,
+    "start": 0.426,
+    "impact": 0.461,
+    "end": 0.568,
+    "recovery": 0.568,
+    "peakSpeed": 20.731,
+    "dir": [
+     -0.29,
+     0.408,
+     -0.866
+    ],
+    "tipAtImpact": [
+     0.901,
+     0.459,
+     0.078
+    ]
+   }
+  ]
+ },
+ "sp_skill_3": {
+  "id": "sp_skill_3",
+  "file": "AS_Skill_03_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_especial",
+  "pack": "spear",
+  "n": 96,
+  "dt": 0.03579,
+  "dur": 3.4,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 206,
+  "srcFps": 60.29,
+  "srcKeys": 19386,
+  "srcTracks": 165,
+  "rmDist": 6.881,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.881
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.215,
+    "impact": 0.358,
+    "end": 0.537,
+    "recovery": 0.573,
+    "peakSpeed": 17.498,
+    "dir": [
+     -0.639,
+     0.673,
+     -0.374
+    ],
+    "tipAtImpact": [
+     0.63,
+     1.901,
+     -0.599
+    ]
+   },
+   {
+    "windup": 0.716,
+    "start": 0.752,
+    "impact": 0.931,
+    "end": 1.324,
+    "recovery": 1.396,
+    "peakSpeed": 21.2,
+    "dir": [
+     -0.611,
+     -0.032,
+     0.791
+    ],
+    "tipAtImpact": [
+     -0.733,
+     3.671,
+     -0.221
+    ]
+   },
+   {
+    "windup": 2.04,
+    "start": 2.255,
+    "impact": 2.434,
+    "end": 2.792,
+    "recovery": 2.899,
+    "peakSpeed": 16.545,
+    "dir": [
+     -0.989,
+     0.063,
+     -0.136
+    ],
+    "tipAtImpact": [
+     -0.244,
+     1.423,
+     1.217
+    ]
+   }
+  ]
+ },
+ "sp_skill_3v2": {
+  "id": "sp_skill_3v2",
+  "file": "AS_Skill_03v2_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_especial",
+  "pack": "spear",
+  "n": 87,
+  "dt": 0.03566,
+  "dur": 3.067,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 186,
+  "srcFps": 60.32,
+  "srcKeys": 17526,
+  "srcTracks": 165,
+  "rmDist": 6.984,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.984
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.214,
+    "impact": 0.357,
+    "end": 0.535,
+    "recovery": 0.606,
+    "peakSpeed": 17.473,
+    "dir": [
+     -0.63,
+     0.675,
+     -0.384
+    ],
+    "tipAtImpact": [
+     0.64,
+     1.889,
+     -0.586
+    ]
+   },
+   {
+    "windup": 0.713,
+    "start": 0.749,
+    "impact": 0.927,
+    "end": 1.319,
+    "recovery": 1.533,
+    "peakSpeed": 20.976,
+    "dir": [
+     -0.661,
+     0.0,
+     0.75
+    ],
+    "tipAtImpact": [
+     -0.688,
+     3.665,
+     -0.265
+    ]
+   }
+  ]
+ },
+ "sp_ult_end": {
+  "id": "sp_ult_end",
+  "file": "AS_Ultimate_Attack_End_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_pesado",
+  "pack": "spear",
+  "n": 45,
+  "dt": 0.035989,
+  "dur": 1.584,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 97,
+  "srcFps": 60.62,
+  "srcKeys": 8362,
+  "srcTracks": 165,
+  "rmDist": 4.029,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.029
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.036,
+    "start": 0.108,
+    "impact": 0.216,
+    "end": 0.54,
+    "recovery": 0.612,
+    "peakSpeed": 26.26,
+    "dir": [
+     -0.937,
+     0.343,
+     0.069
+    ],
+    "tipAtImpact": [
+     0.259,
+     0.814,
+     1.09
+    ]
+   }
+  ]
+ },
+ "sp_ult_all": {
+  "id": "sp_ult_all",
+  "file": "AS_Ultimate_Attack_All_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_pesado",
+  "pack": "spear",
+  "n": 66,
+  "dt": 0.035643,
+  "dur": 2.317,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 141,
+  "srcFps": 60.43,
+  "srcKeys": 11686,
+  "srcTracks": 165,
+  "rmDist": 6.279,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.279
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.178,
+    "start": 0.214,
+    "impact": 0.249,
+    "end": 0.356,
+    "recovery": 1.319,
+    "peakSpeed": 24.921,
+    "dir": [
+     0.312,
+     0.032,
+     -0.95
+    ],
+    "tipAtImpact": [
+     0.389,
+     0.641,
+     0.919
+    ]
+   },
+   {
+    "windup": 0.178,
+    "start": 0.606,
+    "impact": 0.962,
+    "end": 1.283,
+    "recovery": 1.319,
+    "peakSpeed": 26.321,
+    "dir": [
+     -0.889,
+     0.373,
+     -0.265
+    ],
+    "tipAtImpact": [
+     -0.134,
+     1.026,
+     1.088
+    ]
+   }
+  ]
+ },
+ "sp_slam_1": {
+  "id": "sp_slam_1",
+  "file": "AS_Attack_Air_to_Floor_01_End_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_pesado",
+  "pack": "spear",
+  "n": 52,
+  "dt": 0.035624,
+  "dur": 1.817,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 111,
+  "srcFps": 60.55,
+  "srcKeys": 11097,
+  "srcTracks": 165,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.142,
+    "recovery": 0.178,
+    "peakSpeed": 16.29,
+    "dir": [
+     -0.508,
+     -0.772,
+     -0.381
+    ],
+    "tipAtImpact": [
+     0.564,
+     1.782,
+     -0.172
+    ]
+   }
+  ]
+ },
+ "sp_slam_2": {
+  "id": "sp_slam_2",
+  "file": "AS_Attack_Air_to_Floor_02_End_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_pesado",
+  "pack": "spear",
+  "n": 62,
+  "dt": 0.035794,
+  "dur": 2.183,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 133,
+  "srcFps": 60.45,
+  "srcKeys": 12485,
+  "srcTracks": 165,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.072,
+    "end": 0.179,
+    "recovery": 0.215,
+    "peakSpeed": 15.926,
+    "dir": [
+     0.271,
+     -0.792,
+     -0.548
+    ],
+    "tipAtImpact": [
+     0.223,
+     0.877,
+     0.493
+    ]
+   }
+  ]
+ },
+ "sp_dash_atk": {
+  "id": "sp_dash_atk",
+  "file": "AS_Dash_Air_Attack_End_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_investida",
+  "pack": "spear",
+  "n": 17,
+  "dt": 0.036486,
+  "dur": 0.584,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 37,
+  "srcFps": 61.67,
+  "srcKeys": 3109,
+  "srcTracks": 165,
+  "rmDist": 4.576,
+  "rmEnd": [
+   0.0,
+   0.0,
+   4.576
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.073,
+    "end": 0.182,
+    "recovery": 0.219,
+    "peakSpeed": 20.008,
+    "dir": [
+     0.269,
+     0.855,
+     0.444
+    ],
+    "tipAtImpact": [
+     -0.524,
+     1.468,
+     -0.273
+    ]
+   }
+  ]
+ },
+ "sp_air_ult": {
+  "id": "sp_air_ult",
+  "file": "AS_Ultimate_Attack_Air_All_Seq",
+  "cat": "COMBATE",
+  "sub": "lanca_aereo",
+  "pack": "spear",
+  "n": 57,
+  "dt": 0.035419,
+  "dur": 1.983,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 121,
+  "srcFps": 60.5,
+  "srcKeys": 9905,
+  "srcTracks": 165,
+  "rmDist": 6.279,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.279
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.177,
+    "start": 0.213,
+    "impact": 0.248,
+    "end": 0.354,
+    "recovery": 1.346,
+    "peakSpeed": 25.328,
+    "dir": [
+     0.325,
+     0.171,
+     -0.93
+    ],
+    "tipAtImpact": [
+     0.352,
+     0.895,
+     0.93
+    ]
+   },
+   {
+    "windup": 0.177,
+    "start": 0.815,
+    "impact": 0.956,
+    "end": 1.275,
+    "recovery": 1.346,
+    "peakSpeed": 26.264,
+    "dir": [
+     -0.945,
+     0.262,
+     -0.194
+    ],
+    "tipAtImpact": [
+     -0.022,
+     1.507,
+     1.107
+    ]
+   }
+  ]
+ },
+ "sp_jump_start": {
+  "id": "sp_jump_start",
+  "file": "AS_Jump_Combat_Start_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_pulo",
+  "pack": "spear",
+  "n": 12,
+  "dt": 0.036422,
+  "dur": 0.401,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 26,
+  "srcFps": 62.4,
+  "srcKeys": 2391,
+  "srcTracks": 165
+ },
+ "sp_jump_loop": {
+  "id": "sp_jump_loop",
+  "file": "AS_Jump_Combat_Loop_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_pulo_ar",
+  "pack": "spear",
+  "n": 17,
+  "dt": 0.035446,
+  "dur": 0.567,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 36,
+  "srcFps": 61.71,
+  "srcKeys": 3348,
+  "srcTracks": 165
+ },
+ "sp_jump_end": {
+  "id": "sp_jump_end",
+  "file": "AS_Jump_Combat_End_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_pulo_pouso",
+  "pack": "spear",
+  "n": 38,
+  "dt": 0.035591,
+  "dur": 1.317,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 81,
+  "srcFps": 60.75,
+  "srcKeys": 7087,
+  "srcTracks": 165
+ },
+ "sp_double_jump": {
+  "id": "sp_double_jump",
+  "file": "AS_Double_Jump_Combat_0_Seq",
+  "cat": "LOCOMOCAO",
+  "sub": "lanca_pulo_duplo",
+  "pack": "spear",
+  "n": 31,
+  "dt": 0.035564,
+  "dur": 1.067,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 66,
+  "srcFps": 60.92,
+  "srcKeys": 4843,
+  "srcTracks": 165
+ },
+ "sp_counter_l": {
+  "id": "sp_counter_l",
+  "file": "AS_Parry_Counter_Attack_L_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_contra",
+  "pack": "spear",
+  "n": 92,
+  "dt": 0.035532,
+  "dur": 3.233,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 196,
+  "srcFps": 60.31,
+  "srcKeys": 16917,
+  "srcTracks": 165,
+  "rmDist": 6.278,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.278
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.071,
+    "start": 0.249,
+    "impact": 0.355,
+    "end": 0.426,
+    "recovery": 0.64,
+    "peakSpeed": 17.858,
+    "dir": [
+     0.695,
+     0.71,
+     0.119
+    ],
+    "tipAtImpact": [
+     0.219,
+     0.814,
+     0.856
+    ]
+   },
+   {
+    "windup": 0.924,
+    "start": 0.995,
+    "impact": 1.101,
+    "end": 1.208,
+    "recovery": 1.208,
+    "peakSpeed": 35.518,
+    "dir": [
+     0.093,
+     -0.675,
+     0.732
+    ],
+    "tipAtImpact": [
+     0.627,
+     2.759,
+     0.161
+    ]
+   }
+  ]
+ },
+ "sp_counter_r": {
+  "id": "sp_counter_r",
+  "file": "AS_Parry_Counter_Attack_R_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_contra",
+  "pack": "spear",
+  "n": 92,
+  "dt": 0.035532,
+  "dur": 3.233,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 196,
+  "srcFps": 60.31,
+  "srcKeys": 17430,
+  "srcTracks": 165,
+  "rmDist": 5.779,
+  "rmEnd": [
+   0.0,
+   0.0,
+   5.779
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.284,
+    "end": 0.497,
+    "recovery": 0.746,
+    "peakSpeed": 14.396,
+    "dir": [
+     0.719,
+     0.393,
+     -0.573
+    ],
+    "tipAtImpact": [
+     -1.482,
+     1.549,
+     -0.542
+    ]
+   },
+   {
+    "windup": 0.888,
+    "start": 1.03,
+    "impact": 1.066,
+    "end": 1.173,
+    "recovery": 1.208,
+    "peakSpeed": 13.09,
+    "dir": [
+     0.116,
+     -0.249,
+     -0.962
+    ],
+    "tipAtImpact": [
+     0.312,
+     0.522,
+     0.308
+    ]
+   }
+  ]
+ },
+ "sp_block_start": {
+  "id": "sp_block_start",
+  "file": "AS_Block_Start_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_bloqueio",
+  "pack": "spear",
+  "n": 12,
+  "dt": 0.036422,
+  "dur": 0.401,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 26,
+  "srcFps": 62.4,
+  "srcKeys": 2263,
+  "srcTracks": 165,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.146,
+    "end": 0.291,
+    "recovery": 0.328,
+    "peakSpeed": 3.934,
+    "dir": [
+     0.192,
+     -0.517,
+     -0.834
+    ],
+    "tipAtImpact": [
+     0.749,
+     0.476,
+     0.544
+    ]
+   }
+  ]
+ },
+ "sp_block_loop": {
+  "id": "sp_block_loop",
+  "file": "AS_Block_Loop_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_bloqueio",
+  "pack": "spear",
+  "n": 141,
+  "dt": 0.07131,
+  "dur": 9.983,
+  "loop": true,
+  "rm": false,
+  "srcFrames": 601,
+  "srcFps": 60.1,
+  "srcKeys": 38451,
+  "srcTracks": 165
+ },
+ "sp_block_end": {
+  "id": "sp_block_end",
+  "file": "AS_Block_End_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_bloqueio",
+  "pack": "spear",
+  "n": 17,
+  "dt": 0.035446,
+  "dur": 0.567,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 36,
+  "srcFps": 61.71,
+  "srcKeys": 3154,
+  "srcTracks": 165,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.035,
+    "impact": 0.142,
+    "end": 0.354,
+    "recovery": 0.532,
+    "peakSpeed": 3.465,
+    "dir": [
+     -0.06,
+     0.668,
+     0.742
+    ],
+    "tipAtImpact": [
+     0.771,
+     0.368,
+     0.349
+    ]
+   }
+  ]
+ },
+ "sp_block_hit": {
+  "id": "sp_block_hit",
+  "file": "AS_Block_Hit_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_bloqueio",
+  "pack": "spear",
+  "n": 24,
+  "dt": 0.035521,
+  "dur": 0.817,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 51,
+  "srcFps": 61.2,
+  "srcKeys": 4422,
+  "srcTracks": 165
+ },
+ "sp_block_break": {
+  "id": "sp_block_break",
+  "file": "AS_Block_Hit_Break_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_quebra",
+  "pack": "spear",
+  "n": 29,
+  "dt": 0.035129,
+  "dur": 0.984,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 61,
+  "srcFps": 61.0,
+  "srcKeys": 4933,
+  "srcTracks": 165,
+  "rmDist": 1.115,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -1.115
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.035,
+    "end": 0.105,
+    "recovery": 0.492,
+    "peakSpeed": 13.795,
+    "dir": [
+     -0.177,
+     0.91,
+     0.375
+    ],
+    "tipAtImpact": [
+     0.837,
+     0.498,
+     0.687
+    ]
+   }
+  ]
+ },
+ "sp_parry_l": {
+  "id": "sp_parry_l",
+  "file": "AS_Parry_L_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_parry",
+  "pack": "spear",
+  "n": 31,
+  "dt": 0.035564,
+  "dur": 1.067,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 66,
+  "srcFps": 60.92,
+  "srcKeys": 5814,
+  "srcTracks": 165,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.107,
+    "recovery": 0.213,
+    "peakSpeed": 5.677,
+    "dir": [
+     -0.487,
+     -0.092,
+     -0.869
+    ],
+    "tipAtImpact": [
+     0.628,
+     0.096,
+     -0.1
+    ]
+   },
+   {
+    "windup": 0.498,
+    "start": 0.569,
+    "impact": 0.747,
+    "end": 0.854,
+    "recovery": 1.031,
+    "peakSpeed": 6.513,
+    "dir": [
+     -0.059,
+     0.203,
+     0.977
+    ],
+    "tipAtImpact": [
+     0.746,
+     0.434,
+     0.411
+    ]
+   }
+  ]
+ },
+ "sp_parry_r": {
+  "id": "sp_parry_r",
+  "file": "AS_Parry_R_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_parry",
+  "pack": "spear",
+  "n": 31,
+  "dt": 0.035564,
+  "dur": 1.067,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 66,
+  "srcFps": 60.92,
+  "srcKeys": 5305,
+  "srcTracks": 165,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.036,
+    "end": 0.071,
+    "recovery": 0.107,
+    "peakSpeed": 7.1,
+    "dir": [
+     -0.495,
+     0.668,
+     0.555
+    ],
+    "tipAtImpact": [
+     0.521,
+     0.569,
+     0.438
+    ]
+   }
+  ]
+ },
+ "sp_dodge_F": {
+  "id": "sp_dodge_F",
+  "file": "AS_Dodge_Combat_F_0_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_esquiva",
+  "pack": "spear",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 8463,
+  "srcTracks": 165,
+  "rmDist": 6.284,
+  "rmEnd": [
+   0.0,
+   0.0,
+   6.284
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.179,
+    "impact": 0.251,
+    "end": 0.359,
+    "recovery": 0.395,
+    "peakSpeed": 10.454,
+    "dir": [
+     -0.322,
+     0.739,
+     -0.592
+    ],
+    "tipAtImpact": [
+     0.804,
+     0.673,
+     0.296
+    ]
+   },
+   {
+    "windup": 0.502,
+    "start": 0.538,
+    "impact": 0.61,
+    "end": 0.825,
+    "recovery": 0.933,
+    "peakSpeed": 7.093,
+    "dir": [
+     0.74,
+     -0.626,
+     0.247
+    ],
+    "tipAtImpact": [
+     0.484,
+     1.102,
+     -0.202
+    ]
+   }
+  ]
+ },
+ "sp_dodge_B": {
+  "id": "sp_dodge_B",
+  "file": "AS_Dodge_Combat_B_180_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_esquiva",
+  "pack": "spear",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 8388,
+  "srcTracks": 165,
+  "rmDist": 6.284,
+  "rmEnd": [
+   0.0,
+   0.0,
+   -6.284
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.072,
+    "end": 0.179,
+    "recovery": 0.933,
+    "peakSpeed": 11.536,
+    "dir": [
+     0.28,
+     -0.068,
+     -0.958
+    ],
+    "tipAtImpact": [
+     1.004,
+     0.525,
+     0.182
+    ]
+   },
+   {
+    "windup": 0.0,
+    "start": 0.395,
+    "impact": 0.502,
+    "end": 0.61,
+    "recovery": 0.933,
+    "peakSpeed": 15.437,
+    "dir": [
+     -0.146,
+     0.258,
+     0.955
+    ],
+    "tipAtImpact": [
+     -0.723,
+     1.134,
+     -0.41
+    ]
+   }
+  ]
+ },
+ "sp_dodge_L": {
+  "id": "sp_dodge_L",
+  "file": "AS_Dodge_Combat_L_90_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_esquiva",
+  "pack": "spear",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 8704,
+  "srcTracks": 165,
+  "rmDist": 6.284,
+  "rmEnd": [
+   6.284,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.179,
+    "start": 0.251,
+    "impact": 0.251,
+    "end": 0.323,
+    "recovery": 0.43,
+    "peakSpeed": 6.295,
+    "dir": [
+     -0.671,
+     0.309,
+     0.674
+    ],
+    "tipAtImpact": [
+     0.593,
+     0.342,
+     0.49
+    ]
+   },
+   {
+    "windup": 0.502,
+    "start": 0.538,
+    "impact": 0.574,
+    "end": 0.789,
+    "recovery": 0.933,
+    "peakSpeed": 11.935,
+    "dir": [
+     0.464,
+     0.079,
+     -0.882
+    ],
+    "tipAtImpact": [
+     0.326,
+     0.862,
+     0.677
+    ]
+   }
+  ]
+ },
+ "sp_dodge_R": {
+  "id": "sp_dodge_R",
+  "file": "AS_Dodge_Combat_R_90_Seq",
+  "cat": "DEFESA",
+  "sub": "lanca_esquiva",
+  "pack": "spear",
+  "n": 47,
+  "dt": 0.035873,
+  "dur": 1.65,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 101,
+  "srcFps": 60.6,
+  "srcKeys": 8497,
+  "srcTracks": 165,
+  "rmDist": 6.284,
+  "rmEnd": [
+   -6.284,
+   0.0,
+   0.0
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.036,
+    "impact": 0.251,
+    "end": 0.323,
+    "recovery": 0.359,
+    "peakSpeed": 11.592,
+    "dir": [
+     -0.257,
+     0.58,
+     -0.773
+    ],
+    "tipAtImpact": [
+     0.738,
+     0.76,
+     -0.113
+    ]
+   },
+   {
+    "windup": 0.538,
+    "start": 0.574,
+    "impact": 0.61,
+    "end": 0.789,
+    "recovery": 0.933,
+    "peakSpeed": 8.832,
+    "dir": [
+     0.625,
+     -0.447,
+     0.64
+    ],
+    "tipAtImpact": [
+     0.622,
+     1.231,
+     -0.639
+    ]
+   }
+  ]
+ },
+ "sp_exec_1": {
+  "id": "sp_exec_1",
+  "file": "AS_Execution_01_Seq",
+  "cat": "CINEMATICA",
+  "sub": "lanca_execucao",
+  "pack": "spear",
+  "n": 99,
+  "dt": 0.035545,
+  "dur": 3.483,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 211,
+  "srcFps": 60.29,
+  "srcKeys": 18189,
+  "srcTracks": 165,
+  "pair": "sp_exec_t1",
+  "rmDist": 2.249,
+  "rmEnd": [
+   0.0,
+   0.0,
+   2.249
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.178,
+    "start": 0.213,
+    "impact": 0.249,
+    "end": 0.355,
+    "recovery": 0.391,
+    "peakSpeed": 25.1,
+    "dir": [
+     0.327,
+     0.029,
+     -0.945
+    ],
+    "tipAtImpact": [
+     0.354,
+     0.637,
+     0.93
+    ]
+   },
+   {
+    "windup": 1.244,
+    "start": 1.28,
+    "impact": 1.315,
+    "end": 1.493,
+    "recovery": 1.528,
+    "peakSpeed": 18.501,
+    "dir": [
+     0.565,
+     0.579,
+     0.588
+    ],
+    "tipAtImpact": [
+     0.572,
+     1.021,
+     -0.489
+    ]
+   }
+  ]
+ },
+ "sp_exec_t1": {
+  "id": "sp_exec_t1",
+  "file": "AS_Target_01_Seq",
+  "cat": "CINEMATICA",
+  "sub": "lanca_execucao_alvo",
+  "pack": "spear",
+  "n": 99,
+  "dt": 0.035545,
+  "dur": 3.483,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 211,
+  "srcFps": 60.29,
+  "srcKeys": 7730,
+  "srcTracks": 165,
+  "pairOf": "sp_exec_1",
+  "rmDist": 1.236,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.236
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 1.244,
+    "start": 1.386,
+    "impact": 1.457,
+    "end": 1.528,
+    "recovery": 1.564,
+    "peakSpeed": 25.181,
+    "dir": [
+     -0.771,
+     -0.513,
+     0.377
+    ],
+    "tipAtImpact": [
+     0.438,
+     0.296,
+     0.765
+    ]
+   }
+  ]
+ },
+ "sp_exec_2": {
+  "id": "sp_exec_2",
+  "file": "AS_Execution_02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "lanca_execucao",
+  "pack": "spear",
+  "n": 87,
+  "dt": 0.03566,
+  "dur": 3.067,
+  "loop": false,
+  "rm": true,
+  "srcFrames": 186,
+  "srcFps": 60.32,
+  "srcKeys": 16112,
+  "srcTracks": 165,
+  "pair": "sp_exec_t2",
+  "rmDist": 1.091,
+  "rmEnd": [
+   0.0,
+   0.0,
+   1.091
+  ],
+  "rmYaw": 0.0,
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.0,
+    "impact": 0.285,
+    "end": 0.392,
+    "recovery": 0.392,
+    "peakSpeed": 34.663,
+    "dir": [
+     0.278,
+     -0.008,
+     0.96
+    ],
+    "tipAtImpact": [
+     1.047,
+     1.735,
+     -0.688
+    ]
+   },
+   {
+    "windup": 1.034,
+    "start": 1.07,
+    "impact": 1.141,
+    "end": 1.212,
+    "recovery": 1.248,
+    "peakSpeed": 27.95,
+    "dir": [
+     -0.877,
+     -0.449,
+     0.168
+    ],
+    "tipAtImpact": [
+     0.129,
+     0.831,
+     1.334
+    ]
+   }
+  ]
+ },
+ "sp_exec_t2": {
+  "id": "sp_exec_t2",
+  "file": "AS_Target_02_Seq",
+  "cat": "CINEMATICA",
+  "sub": "lanca_execucao_alvo",
+  "pack": "spear",
+  "n": 87,
+  "dt": 0.03566,
+  "dur": 3.067,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 186,
+  "srcFps": 60.32,
+  "srcKeys": 8836,
+  "srcTracks": 165,
+  "pairOf": "sp_exec_2",
+  "swings": [
+   {
+    "windup": 0.285,
+    "start": 0.285,
+    "impact": 0.357,
+    "end": 0.464,
+    "recovery": 0.571,
+    "peakSpeed": 6.335,
+    "dir": [
+     0.451,
+     -0.033,
+     -0.892
+    ],
+    "tipAtImpact": [
+     0.878,
+     0.678,
+     0.405
+    ]
+   },
+   {
+    "windup": 0.785,
+    "start": 1.141,
+    "impact": 1.177,
+    "end": 1.426,
+    "recovery": 1.747,
+    "peakSpeed": 8.41,
+    "dir": [
+     -0.496,
+     -0.233,
+     -0.836
+    ],
+    "tipAtImpact": [
+     0.931,
+     0.609,
+     0.168
+    ]
+   }
+  ]
+ },
+ "sp_exec_3": {
+  "id": "sp_exec_3",
+  "file": "AS_Execution_03_Seq",
+  "cat": "CINEMATICA",
+  "sub": "lanca_execucao",
+  "pack": "spear",
+  "n": 73,
+  "dt": 0.03565,
+  "dur": 2.567,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 156,
+  "srcFps": 60.39,
+  "srcKeys": 12597,
+  "srcTracks": 165,
+  "pair": "sp_exec_t3",
+  "swings": [
+   {
+    "windup": 0.0,
+    "start": 0.107,
+    "impact": 0.178,
+    "end": 0.285,
+    "recovery": 0.321,
+    "peakSpeed": 14.623,
+    "dir": [
+     -0.443,
+     0.041,
+     -0.896
+    ],
+    "tipAtImpact": [
+     0.327,
+     0.723,
+     -0.156
+    ]
+   },
+   {
+    "windup": 0.463,
+    "start": 0.535,
+    "impact": 0.677,
+    "end": 0.856,
+    "recovery": 0.891,
+    "peakSpeed": 20.88,
+    "dir": [
+     0.989,
+     -0.141,
+     0.05
+    ],
+    "tipAtImpact": [
+     -0.16,
+     1.826,
+     0.898
+    ]
+   }
+  ]
+ },
+ "sp_exec_t3": {
+  "id": "sp_exec_t3",
+  "file": "AS_Target_03_Seq",
+  "cat": "CINEMATICA",
+  "sub": "lanca_execucao_alvo",
+  "pack": "spear",
+  "n": 73,
+  "dt": 0.03565,
+  "dur": 2.567,
+  "loop": false,
+  "rm": false,
+  "srcFrames": 156,
+  "srcFps": 60.39,
+  "srcKeys": 6391,
+  "srcTracks": 165,
+  "pairOf": "sp_exec_3",
+  "swings": [
+   {
+    "windup": 0.143,
+    "start": 0.178,
+    "impact": 0.25,
+    "end": 0.428,
+    "recovery": 0.998,
+    "peakSpeed": 13.517,
+    "dir": [
+     -0.323,
+     0.85,
+     -0.417
+    ],
+    "tipAtImpact": [
+     0.638,
+     1.561,
+     0.246
+    ]
+   },
+   {
+    "windup": 0.143,
+    "start": 0.784,
+    "impact": 0.82,
+    "end": 0.927,
+    "recovery": 0.998,
+    "peakSpeed": 15.233,
+    "dir": [
+     -0.201,
+     -0.932,
+     0.3
+    ],
+    "tipAtImpact": [
+     -0.357,
+     1.165,
+     0.919
+    ]
+   }
+  ]
+ }
+}
